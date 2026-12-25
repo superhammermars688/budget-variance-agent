@@ -152,7 +152,7 @@ In the demonstration one case was marked as amended while its text stayed that o
 
 ## D-036 The dashboard shows one quarter, from two small tables
 
-All three charts show October to December. If the accounts covered the full year and the causes only one quarter, the charts would not add up to the same amount, and a reader could not tell why. What is not explained is EUR +9,101 in total, but that is EUR 35,390 better and EUR 26,289 worse than the budget in different cases. One bar would hide most of it, so there are two. The program gives Tableau only two tables with what the charts need; documents, decisions and the log stay in the databases. The dashboard is built by hand, so that its author can explain and change it.
+All three charts show October to December. If the accounts covered the full year and the causes only one quarter, the charts would not add up to the same amount, and a reader could not tell why. What is not explained is EUR +9,101 in total, but that is EUR 35,390 better and EUR 26,289 worse than the budget in different cases. One bar would hide most of it, so there are two. The program gives Tableau only two tables with what the charts need; documents, decisions and the log stay in the databases. The charts are built by hand in Tableau, so that their author can explain and change them.
 
 ## D-037 A website of its own, which replays the run
 

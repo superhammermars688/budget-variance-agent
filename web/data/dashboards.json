@@ -1,3 +1,20 @@
 {
- "dashboards": []
+ "dashboards": [
+  {
+   "id": "budget_variance_report",
+   "title": "Budget variance report",
+   "question": "Why did the result differ from the budget?",
+   "text": "The approved results of October to December 2026 on one screen, from the budget to the actual figure, by store and by cause. Choose a month, click a store, or open the case behind a cause.",
+   "views": [
+    {
+     "tool": "Tableau",
+     "address": "https://public.tableau.com/views/Budgetvariancereport/Budgetvariancereport?:showVizHome=no",
+     "picture": "/dashboards/budget_variance_report-tableau.webp",
+     "width": 2600,
+     "height": 1640,
+     "alt": "Dashboard with three charts. From budget to actual: the store contribution falls from EUR 2,009K in the budget to EUR 1,566K. Where: the webshop, EUR 47K below its budget, and Station Square, EUR 45K below, differ most. Why: products out of stock cost EUR 110K, the general pay rise EUR 62K and the energy price EUR 55K."
+    }
+   ]
+  }
+ ]
 }

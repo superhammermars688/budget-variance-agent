@@ -1,6 +1,6 @@
 # The dashboard
 
-This page describes a Tableau dashboard for the demonstration quarter, October to December 2026. This repository holds its data. The dashboard reads approved explanations only. The notation follows IBCS 2.0, the International Business Communication Standards (CC BY-SA 4.0).
+This page describes the Tableau dashboard of the demonstration quarter, October to December 2026. It is published on [Tableau Public](https://public.tableau.com/views/Budgetvariancereport/Budgetvariancereport?:showVizHome=no); this repository holds its data. The dashboard reads approved explanations only. The notation follows IBCS 2.0, the International Business Communication Standards (CC BY-SA 4.0).
 
 | Chart | Question | Form |
 |---|---|---|
@@ -8,7 +8,7 @@ This page describes a Tableau dashboard for the demonstration quarter, October t
 | 2 Where | Which stores? | One bar per store and one for the webshop, sorted (UN 3.3) |
 | 3 Why | Which approved causes? | One bar per cause; what has no approved cause is grey and has its own bars. "Not explained" has two, one for the cases that ended better than the budget and one for those that ended worse |
 
-A filter selects the month in all three charts. A click on a store shows its accounts in chart 1. Chart 3 does not follow the store: causes such as the pay rise were examined once for the whole company, and a split by store would be an invented figure. Every case has a page of its own on the website of the project, `cases/<case id>/`, so a cause can lead to its explanation.
+A filter selects the month in all three charts. A click on a store shows its accounts in chart 1. Chart 3 does not follow the store: causes such as the pay rise were examined once for the whole company, and a split by store would be an invented figure. A click on a cause offers a link to its case on the website of the project, with the evidence and the decision. In a single month every named cause belongs to one case. Where a bar covers several cases, or none, the link opens the list of cases.
 
 All three charts add up to the same difference, EUR -442,774. The program compares them to the cent before it writes the files.
 
@@ -21,7 +21,7 @@ All three charts add up to the same difference, EUR -442,774. The program compar
 | `dashboard_accounts` | an account of a store in a month: budget, actual, effect on the contribution; plus one row each for the budget and the actual total | 825 |
 | `dashboard_reasons` | a cause of a case and its effect on the contribution | 132 |
 
-The workbook is not in this repository. It reads these files as they are and never changes a figure ([D-038](decisions.md)).
+The workbook is not in this repository, but it can be downloaded from Tableau Public. It reads these files as they are and never changes a figure ([D-038](decisions.md)).
 
 A published dashboard is listed in `web/data/dashboards.json` with its address and picture, and the website then has a page for it. The same dashboard in a second tool, from the same rows, appears there behind a switch.
 

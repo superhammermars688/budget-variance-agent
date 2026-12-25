@@ -3,7 +3,10 @@
 import { useState } from "react";
 import type { View } from "@/lib/dashboards";
 
-/** The picture of a dashboard; a click opens the live one. Published in two tools, it gets a switch. */
+/**
+ * The picture of a dashboard; a click opens the live one. Published in two tools, it gets a switch.
+ * On a small screen the picture keeps a size that can be read and moves sideways.
+ */
 export function Views({ views, title, base }: { views: View[]; title: string; base: string }) {
   const [tool, setTool] = useState(views[0].tool);
   const v = views.find((x) => x.tool === tool) ?? views[0];
@@ -26,9 +29,12 @@ export function Views({ views, title, base }: { views: View[]; title: string; ba
           Open in {v.tool}<span className="sr-only"> (opens in a new tab)</span>
         </a>
       </div>
-      <a href={v.address} target="_blank" rel="noopener" className="mt-7 block border border-line hover:border-ink">
-        <img src={base + v.picture} width={v.width} height={v.height} alt={v.alt} className="block h-auto w-full" />
-      </a>
+      <p className="mt-6 text-[0.95rem] text-muted lg:hidden">Swipe sideways to see the whole picture.</p>
+      <div className="mt-3 overflow-x-auto border border-line hover:border-ink lg:mt-7">
+        <a href={v.address} target="_blank" rel="noopener" className="block w-[65rem] lg:w-full">
+          <img src={base + v.picture} width={v.width} height={v.height} alt={v.alt} className="block h-auto w-full" />
+        </a>
+      </div>
     </>
   );
 }

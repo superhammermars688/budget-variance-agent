@@ -89,7 +89,7 @@ export const PARTS: Record<"data" | "program" | "model" | "log" | "person" | "re
   model: { title: "AI model", text: "Chooses what to look up, finds the cause and writes the explanation", now: "Here: Claude, through its API", swap: true },
   log: { title: "Log", text: "Who did what, with which model, instructions and rules", now: "A later change would show" },
   person: { title: "Person", text: "Approves, changes or returns every case", now: "On a page of the program" },
-  report: { title: "Report", text: "Monthly report and dashboard, from approved results only", now: "Here: web page, tables for Tableau", swap: true },
+  report: { title: "Report", text: "Monthly report and dashboard, from approved results only", now: "Here: web page, Tableau dashboard", swap: true },
 };
 
 export const SWAPS = [
