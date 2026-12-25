@@ -1,0 +1,126 @@
+@import "tailwindcss";
+
+/* The look comes from the notation of finance reports (IBCS): an outlined bar is the budget, a solid
+   bar the actual figure, green helps the result, red harms it, stripes have no approved cause.
+   Red and green are used for nothing else. Every text colour passes WCAG AA on its surface. */
+@theme {
+  --font-sans: var(--font-plex), ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-cond: var(--font-plex-cond), "Arial Narrow", ui-sans-serif, sans-serif;
+
+  --color-ink: #14171c;
+  --color-body: #3b434d;
+  --color-muted: #5f6975;
+  --color-line: #d8dcdf;
+  --color-ground: #f2f4f5;
+  --color-link: #2340b8;
+  --color-link-dark: #182d85;
+  --color-good: #0f766e;
+  --color-bad: #b3261e;
+  --color-open: #8c96a3;
+  --color-mark: #fdf0b4;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  color-scheme: light;
+}
+
+body {
+  background: #fff;
+  color: var(--color-body);
+  font-family: var(--font-sans);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+@layer base {
+  h1,
+  h2,
+  h3 {
+    color: var(--color-ink);
+    font-weight: 600;
+    letter-spacing: -0.018em;
+    line-height: 1.14;
+    text-wrap: balance;
+  }
+  p,
+  li {
+    text-wrap: pretty;
+  }
+  table {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* The picture of how it is built: two columns on a phone, three on a wide screen, arrows between them. */
+.architecture {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-areas: "data model" "read ask" "program program" "check check" "person person" "keep pass" "log report";
+  column-gap: 0.75rem;
+}
+@media (min-width: 64rem) {
+  .architecture {
+    grid-template-columns: minmax(0, 1fr) 7.5rem minmax(0, 1.2fr) 10rem minmax(0, 1fr);
+    grid-template-areas: "data read program ask model" ". . check . ." "log keep person pass report";
+    column-gap: 0;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-link);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* what has no approved cause */
+.striped {
+  background: repeating-linear-gradient(135deg, var(--color-open) 0 2px, #fff 2px 5px);
+  box-shadow: inset 0 0 0 1px var(--color-open);
+}
+
+details > summary {
+  list-style: none;
+  cursor: pointer;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
+details .sign::before {
+  content: "+";
+}
+details[open] > summary .sign::before {
+  content: "\2013";
+}
+
+/* the steps from the budget to the actual figure appear one after the other */
+@media (prefers-reduced-motion: no-preference) {
+  .step {
+    animation: step 420ms cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
+    animation-delay: calc(var(--n) * 70ms);
+  }
+}
+@keyframes step {
+  from {
+    clip-path: inset(0 0 0 100%);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+.grid > * {
+  min-width: 0;
+}
+
+@media print {
+  header nav {
+    display: none;
+  }
+}

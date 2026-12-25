@@ -1,0 +1,826 @@
+month,unit_id,unit_name,step_order,step,step_kind,amount_eur,budget_eur,actual_eur
+2026-10,S01,Harbour Street,0,Budget (BU),total,40730.00,40730.00,28071.57
+2026-10,S01,Harbour Street,1,Net sales,account,-17208.70,297220.00,280011.30
+2026-10,S01,Harbour Street,2,Cost of goods,account,8771.70,155040.00,146268.30
+2026-10,S01,Harbour Street,3,Shrinkage,account,-568.29,2970.00,3538.29
+2026-10,S01,Harbour Street,4,Staff cost,account,-1903.35,54880.00,56783.35
+2026-10,S01,Harbour Street,5,Rent,account,0.00,28330.00,28330.00
+2026-10,S01,Harbour Street,6,Energy,account,-1334.23,3350.00,4684.23
+2026-10,S01,Harbour Street,7,Marketing,account,-8.83,3060.00,3068.83
+2026-10,S01,Harbour Street,8,Freight,account,-350.00,2830.00,3180.00
+2026-10,S01,Harbour Street,9,Other store costs,account,-56.73,6030.00,6086.73
+2026-10,S01,Harbour Street,99,Actual (AC),total,0.00,40730.00,28071.57
+2026-10,S02,Station Square,0,Budget (BU),total,40680.00,40680.00,33221.23
+2026-10,S02,Station Square,1,Net sales,account,-14834.30,297220.00,282385.70
+2026-10,S02,Station Square,2,Cost of goods,account,7504.10,155090.00,147585.90
+2026-10,S02,Station Square,3,Shrinkage,account,-179.27,2970.00,3149.27
+2026-10,S02,Station Square,4,Staff cost,account,-1460.06,54880.00,56340.06
+2026-10,S02,Station Square,5,Rent,account,0.00,28330.00,28330.00
+2026-10,S02,Station Square,6,Energy,account,-1188.33,3350.00,4538.33
+2026-10,S02,Station Square,7,Marketing,account,3060.00,3060.00,0.00
+2026-10,S02,Station Square,8,Freight,account,-311.84,2830.00,3141.84
+2026-10,S02,Station Square,9,Other store costs,account,-49.07,6030.00,6079.07
+2026-10,S02,Station Square,99,Actual (AC),total,0.00,40680.00,33221.23
+2026-10,S03,North Gate,0,Budget (BU),total,41040.00,41040.00,33395.83
+2026-10,S03,North Gate,1,Net sales,account,-10682.90,297220.00,286537.10
+2026-10,S03,North Gate,2,Cost of goods,account,5320.13,154730.00,149409.87
+2026-10,S03,North Gate,3,Shrinkage,account,163.38,2970.00,2806.62
+2026-10,S03,North Gate,4,Staff cost,account,-960.80,54880.00,55840.80
+2026-10,S03,North Gate,5,Rent,account,0.00,28330.00,28330.00
+2026-10,S03,North Gate,6,Energy,account,-1304.03,3350.00,4654.03
+2026-10,S03,North Gate,7,Marketing,account,-15.47,3060.00,3075.47
+2026-10,S03,North Gate,8,Freight,account,-299.12,2830.00,3129.12
+2026-10,S03,North Gate,9,Other store costs,account,134.64,6030.00,5895.36
+2026-10,S03,North Gate,99,Actual (AC),total,0.00,41040.00,33395.83
+2026-10,S04,River Park,0,Budget (BU),total,40670.00,40670.00,43888.06
+2026-10,S04,River Park,1,Net sales,account,13688.60,297220.00,310908.60
+2026-10,S04,River Park,2,Cost of goods,account,-7351.43,155100.00,162451.43
+2026-10,S04,River Park,3,Shrinkage,account,-457.52,2970.00,3427.52
+2026-10,S04,River Park,4,Staff cost,account,-1333.50,54880.00,56213.50
+2026-10,S04,River Park,5,Rent,account,0.00,28330.00,28330.00
+2026-10,S04,River Park,6,Energy,account,-1278.34,3350.00,4628.34
+2026-10,S04,River Park,7,Marketing,account,58.53,3060.00,3001.47
+2026-10,S04,River Park,8,Freight,account,-241.88,2830.00,3071.88
+2026-10,S04,River Park,9,Other store costs,account,133.60,6030.00,5896.40
+2026-10,S04,River Park,99,Actual (AC),total,0.00,40670.00,43888.06
+2026-10,S05,Old Market,0,Budget (BU),total,40530.00,40530.00,33204.92
+2026-10,S05,Old Market,1,Net sales,account,-6548.10,297220.00,290671.90
+2026-10,S05,Old Market,2,Cost of goods,account,3270.57,155240.00,151969.43
+2026-10,S05,Old Market,3,Shrinkage,account,-1.21,2970.00,2971.21
+2026-10,S05,Old Market,4,Staff cost,account,-2407.70,54880.00,57287.70
+2026-10,S05,Old Market,5,Rent,account,0.00,28330.00,28330.00
+2026-10,S05,Old Market,6,Energy,account,-1313.95,3350.00,4663.95
+2026-10,S05,Old Market,7,Marketing,account,16.48,3060.00,3043.52
+2026-10,S05,Old Market,8,Freight,account,-260.96,2830.00,3090.96
+2026-10,S05,Old Market,9,Other store costs,account,-80.21,6030.00,6110.21
+2026-10,S05,Old Market,99,Actual (AC),total,0.00,40530.00,33204.92
+2026-10,S06,Castle Road,0,Budget (BU),total,49690.00,49690.00,30801.56
+2026-10,S06,Castle Road,1,Net sales,account,-15477.30,297220.00,281742.70
+2026-10,S06,Castle Road,2,Cost of goods,account,7801.31,155080.00,147278.69
+2026-10,S06,Castle Road,3,Shrinkage,account,48.85,2970.00,2921.15
+2026-10,S06,Castle Road,4,Staff cost,account,-9829.15,45880.00,55709.15
+2026-10,S06,Castle Road,5,Rent,account,0.00,28330.00,28330.00
+2026-10,S06,Castle Road,6,Energy,account,-1383.25,3350.00,4733.25
+2026-10,S06,Castle Road,7,Marketing,account,59.19,3060.00,3000.81
+2026-10,S06,Castle Road,8,Freight,account,-89.24,2830.00,2919.24
+2026-10,S06,Castle Road,9,Other store costs,account,-18.85,6030.00,6048.85
+2026-10,S06,Castle Road,99,Actual (AC),total,0.00,49690.00,30801.56
+2026-10,S07,Mill Lane,0,Budget (BU),total,19520.00,19520.00,12941.33
+2026-10,S07,Mill Lane,1,Net sales,account,-9934.20,144240.00,134305.80
+2026-10,S07,Mill Lane,2,Cost of goods,account,5128.92,75430.00,70301.08
+2026-10,S07,Mill Lane,3,Shrinkage,account,-56.26,1440.00,1496.26
+2026-10,S07,Mill Lane,4,Staff cost,account,-922.16,26630.00,27552.16
+2026-10,S07,Mill Lane,5,Rent,account,0.00,13750.00,13750.00
+2026-10,S07,Mill Lane,6,Energy,account,-655.88,1680.00,2335.88
+2026-10,S07,Mill Lane,7,Marketing,account,-21.63,1480.00,1501.63
+2026-10,S07,Mill Lane,8,Freight,account,-152.76,1380.00,1532.76
+2026-10,S07,Mill Lane,9,Other store costs,account,35.30,2930.00,2894.70
+2026-10,S07,Mill Lane,99,Actual (AC),total,0.00,19520.00,12941.33
+2026-10,S08,Garden Row,0,Budget (BU),total,19710.00,19710.00,11982.36
+2026-10,S08,Garden Row,1,Net sales,account,-12771.10,144240.00,131468.90
+2026-10,S08,Garden Row,2,Cost of goods,account,6549.59,75240.00,68690.41
+2026-10,S08,Garden Row,3,Shrinkage,account,-93.87,1440.00,1533.87
+2026-10,S08,Garden Row,4,Staff cost,account,-663.30,26630.00,27293.30
+2026-10,S08,Garden Row,5,Rent,account,0.00,13750.00,13750.00
+2026-10,S08,Garden Row,6,Energy,account,-662.50,1680.00,2342.50
+2026-10,S08,Garden Row,7,Marketing,account,-15.12,1480.00,1495.12
+2026-10,S08,Garden Row,8,Freight,account,-76.44,1380.00,1456.44
+2026-10,S08,Garden Row,9,Other store costs,account,5.10,2930.00,2924.90
+2026-10,S08,Garden Row,99,Actual (AC),total,0.00,19710.00,11982.36
+2026-10,S09,Bridge Street,0,Budget (BU),total,19730.00,19730.00,14455.90
+2026-10,S09,Bridge Street,1,Net sales,account,-8272.40,144240.00,135967.60
+2026-10,S09,Bridge Street,2,Cost of goods,account,4271.13,75220.00,70948.87
+2026-10,S09,Bridge Street,3,Shrinkage,account,267.19,1440.00,1172.81
+2026-10,S09,Bridge Street,4,Staff cost,account,-814.67,26630.00,27444.67
+2026-10,S09,Bridge Street,5,Rent,account,0.00,13750.00,13750.00
+2026-10,S09,Bridge Street,6,Energy,account,-657.88,1680.00,2337.88
+2026-10,S09,Bridge Street,7,Marketing,account,67.09,1480.00,1412.91
+2026-10,S09,Bridge Street,8,Freight,account,-165.48,1380.00,1545.48
+2026-10,S09,Bridge Street,9,Other store costs,account,30.92,2930.00,2899.08
+2026-10,S09,Bridge Street,99,Actual (AC),total,0.00,19730.00,14455.90
+2026-10,S10,Orchard Way,0,Budget (BU),total,19730.00,19730.00,11316.57
+2026-10,S10,Orchard Way,1,Net sales,account,-13732.70,144240.00,130507.30
+2026-10,S10,Orchard Way,2,Cost of goods,account,7095.43,75220.00,68124.57
+2026-10,S10,Orchard Way,3,Shrinkage,account,-310.56,1440.00,1750.56
+2026-10,S10,Orchard Way,4,Staff cost,account,-693.20,26630.00,27323.20
+2026-10,S10,Orchard Way,5,Rent,account,0.00,13750.00,13750.00
+2026-10,S10,Orchard Way,6,Energy,account,-636.63,1680.00,2316.63
+2026-10,S10,Orchard Way,7,Marketing,account,33.97,1480.00,1446.03
+2026-10,S10,Orchard Way,8,Freight,account,-184.56,1380.00,1564.56
+2026-10,S10,Orchard Way,9,Other store costs,account,14.82,2930.00,2915.18
+2026-10,S10,Orchard Way,99,Actual (AC),total,0.00,19730.00,11316.57
+2026-10,S11,Theatre Square,0,Budget (BU),total,19550.00,19550.00,14308.41
+2026-10,S11,Theatre Square,1,Net sales,account,-8592.00,144240.00,135648.00
+2026-10,S11,Theatre Square,2,Cost of goods,account,4485.31,75400.00,70914.69
+2026-10,S11,Theatre Square,3,Shrinkage,account,23.04,1440.00,1416.96
+2026-10,S11,Theatre Square,4,Staff cost,account,-464.24,26630.00,27094.24
+2026-10,S11,Theatre Square,5,Rent,account,0.00,13750.00,13750.00
+2026-10,S11,Theatre Square,6,Energy,account,-620.44,1680.00,2300.44
+2026-10,S11,Theatre Square,7,Marketing,account,-7.32,1480.00,1487.32
+2026-10,S11,Theatre Square,8,Freight,account,-89.16,1380.00,1469.16
+2026-10,S11,Theatre Square,9,Other store costs,account,23.22,2930.00,2906.78
+2026-10,S11,Theatre Square,99,Actual (AC),total,0.00,19550.00,14308.41
+2026-10,S12,Canal Side,0,Budget (BU),total,19650.00,19650.00,13519.15
+2026-10,S12,Canal Side,1,Net sales,account,2076.30,144240.00,146316.30
+2026-10,S12,Canal Side,2,Cost of goods,account,-5598.77,75300.00,80898.77
+2026-10,S12,Canal Side,3,Shrinkage,account,-358.99,1440.00,1798.99
+2026-10,S12,Canal Side,4,Staff cost,account,-1437.95,26630.00,28067.95
+2026-10,S12,Canal Side,5,Rent,account,0.00,13750.00,13750.00
+2026-10,S12,Canal Side,6,Energy,account,-681.49,1680.00,2361.49
+2026-10,S12,Canal Side,7,Marketing,account,-16.72,1480.00,1496.72
+2026-10,S12,Canal Side,8,Freight,account,-114.60,1380.00,1494.60
+2026-10,S12,Canal Side,9,Other store costs,account,1.37,2930.00,2928.63
+2026-10,S12,Canal Side,99,Actual (AC),total,0.00,19650.00,13519.15
+2026-10,S13,Church Hill,0,Budget (BU),total,19870.00,19870.00,10027.53
+2026-10,S13,Church Hill,1,Net sales,account,-9112.20,144240.00,135127.80
+2026-10,S13,Church Hill,2,Cost of goods,account,4664.25,75080.00,70415.75
+2026-10,S13,Church Hill,3,Shrinkage,account,-14.57,1440.00,1454.57
+2026-10,S13,Church Hill,4,Staff cost,account,-1218.53,26630.00,27848.53
+2026-10,S13,Church Hill,5,Rent,account,0.00,13750.00,13750.00
+2026-10,S13,Church Hill,6,Energy,account,-4030.02,1680.00,5710.02
+2026-10,S13,Church Hill,7,Marketing,account,-44.47,1480.00,1524.47
+2026-10,S13,Church Hill,8,Freight,account,-70.08,1380.00,1450.08
+2026-10,S13,Church Hill,9,Other store costs,account,-16.85,2930.00,2946.85
+2026-10,S13,Church Hill,99,Actual (AC),total,0.00,19870.00,10027.53
+2026-10,S14,Linden Avenue,0,Budget (BU),total,19610.00,19610.00,10849.49
+2026-10,S14,Linden Avenue,1,Net sales,account,-14497.50,144240.00,129742.50
+2026-10,S14,Linden Avenue,2,Cost of goods,account,7429.53,75340.00,67910.47
+2026-10,S14,Linden Avenue,3,Shrinkage,account,-202.61,1440.00,1642.61
+2026-10,S14,Linden Avenue,4,Staff cost,account,-721.82,26630.00,27351.82
+2026-10,S14,Linden Avenue,5,Rent,account,0.00,13750.00,13750.00
+2026-10,S14,Linden Avenue,6,Energy,account,-600.64,1680.00,2280.64
+2026-10,S14,Linden Avenue,7,Marketing,account,32.73,1480.00,1447.27
+2026-10,S14,Linden Avenue,8,Freight,account,-146.40,1380.00,1526.40
+2026-10,S14,Linden Avenue,9,Other store costs,account,-53.80,2930.00,2983.80
+2026-10,S14,Linden Avenue,99,Actual (AC),total,0.00,19610.00,10849.49
+2026-10,S15,South Gate,0,Budget (BU),total,19890.00,19890.00,15080.98
+2026-10,S15,South Gate,1,Net sales,account,-6247.50,144240.00,137992.50
+2026-10,S15,South Gate,2,Cost of goods,account,3098.87,75060.00,71961.13
+2026-10,S15,South Gate,3,Shrinkage,account,219.18,1440.00,1220.82
+2026-10,S15,South Gate,4,Staff cost,account,-1079.88,26630.00,27709.88
+2026-10,S15,South Gate,5,Rent,account,0.00,13750.00,13750.00
+2026-10,S15,South Gate,6,Energy,account,-656.67,1680.00,2336.67
+2026-10,S15,South Gate,7,Marketing,account,-23.45,1480.00,1503.45
+2026-10,S15,South Gate,8,Freight,account,-101.88,1380.00,1481.88
+2026-10,S15,South Gate,9,Other store costs,account,-17.69,2930.00,2947.69
+2026-10,S15,South Gate,99,Actual (AC),total,0.00,19890.00,15080.98
+2026-10,S16,Fountain Place,0,Budget (BU),total,19780.00,19780.00,10445.69
+2026-10,S16,Fountain Place,1,Net sales,account,-16431.40,144240.00,127808.60
+2026-10,S16,Fountain Place,2,Cost of goods,account,8471.18,75170.00,66698.82
+2026-10,S16,Fountain Place,3,Shrinkage,account,270.36,1440.00,1169.64
+2026-10,S16,Fountain Place,4,Staff cost,account,-974.94,26630.00,27604.94
+2026-10,S16,Fountain Place,5,Rent,account,0.00,13750.00,13750.00
+2026-10,S16,Fountain Place,6,Energy,account,-611.16,1680.00,2291.16
+2026-10,S16,Fountain Place,7,Marketing,account,27.49,1480.00,1452.51
+2026-10,S16,Fountain Place,8,Freight,account,-82.80,1380.00,1462.80
+2026-10,S16,Fountain Place,9,Other store costs,account,-3.04,2930.00,2933.04
+2026-10,S16,Fountain Place,99,Actual (AC),total,0.00,19780.00,10445.69
+2026-10,S17,Tower Street,0,Budget (BU),total,19600.00,19600.00,14912.99
+2026-10,S17,Tower Street,1,Net sales,account,-6935.80,144240.00,137304.20
+2026-10,S17,Tower Street,2,Cost of goods,account,3514.53,75350.00,71835.47
+2026-10,S17,Tower Street,3,Shrinkage,account,57.07,1440.00,1382.93
+2026-10,S17,Tower Street,4,Staff cost,account,-676.02,26630.00,27306.02
+2026-10,S17,Tower Street,5,Rent,account,0.00,13750.00,13750.00
+2026-10,S17,Tower Street,6,Energy,account,-600.32,1680.00,2280.32
+2026-10,S17,Tower Street,7,Marketing,account,36.01,1480.00,1443.99
+2026-10,S17,Tower Street,8,Freight,account,-108.24,1380.00,1488.24
+2026-10,S17,Tower Street,9,Other store costs,account,25.76,2930.00,2904.24
+2026-10,S17,Tower Street,99,Actual (AC),total,0.00,19600.00,14912.99
+2026-10,S18,Meadow Park,0,Budget (BU),total,19820.00,19820.00,8398.67
+2026-10,S18,Meadow Park,1,Net sales,account,-22752.10,144240.00,121487.90
+2026-10,S18,Meadow Park,2,Cost of goods,account,12816.24,75130.00,62313.76
+2026-10,S18,Meadow Park,3,Shrinkage,account,-0.75,1440.00,1440.75
+2026-10,S18,Meadow Park,4,Staff cost,account,-599.70,26630.00,27229.70
+2026-10,S18,Meadow Park,5,Rent,account,0.00,13750.00,13750.00
+2026-10,S18,Meadow Park,6,Energy,account,-687.34,1680.00,2367.34
+2026-10,S18,Meadow Park,7,Marketing,account,-26.61,1480.00,1506.61
+2026-10,S18,Meadow Park,8,Freight,account,-120.96,1380.00,1500.96
+2026-10,S18,Meadow Park,9,Other store costs,account,-50.11,2930.00,2980.11
+2026-10,S18,Meadow Park,99,Actual (AC),total,0.00,19820.00,8398.67
+2026-10,S19,Willow Corner,0,Budget (BU),total,9560.00,9560.00,737.34
+2026-10,S19,Willow Corner,1,Net sales,account,-4736.80,69930.00,65193.20
+2026-10,S19,Willow Corner,2,Cost of goods,account,2394.98,36440.00,34045.02
+2026-10,S19,Willow Corner,3,Shrinkage,account,-5356.78,700.00,6056.78
+2026-10,S19,Willow Corner,4,Staff cost,account,-786.90,12910.00,13696.90
+2026-10,S19,Willow Corner,5,Rent,account,0.00,6670.00,6670.00
+2026-10,S19,Willow Corner,6,Energy,account,-302.81,840.00,1142.81
+2026-10,S19,Willow Corner,7,Marketing,account,22.27,720.00,697.73
+2026-10,S19,Willow Corner,8,Freight,account,-48.68,670.00,718.68
+2026-10,S19,Willow Corner,9,Other store costs,account,-7.94,1420.00,1427.94
+2026-10,S19,Willow Corner,99,Actual (AC),total,0.00,9560.00,737.34
+2026-10,S20,Post Lane,0,Budget (BU),total,9570.00,9570.00,6952.45
+2026-10,S20,Post Lane,1,Net sales,account,-3737.80,69930.00,66192.20
+2026-10,S20,Post Lane,2,Cost of goods,account,1776.42,36430.00,34653.58
+2026-10,S20,Post Lane,3,Shrinkage,account,-60.16,700.00,760.16
+2026-10,S20,Post Lane,4,Staff cost,account,-204.32,12910.00,13114.32
+2026-10,S20,Post Lane,5,Rent,account,0.00,6670.00,6670.00
+2026-10,S20,Post Lane,6,Energy,account,-329.44,840.00,1169.44
+2026-10,S20,Post Lane,7,Marketing,account,-1.01,720.00,721.01
+2026-10,S20,Post Lane,8,Freight,account,-74.12,670.00,744.12
+2026-10,S20,Post Lane,9,Other store costs,account,12.88,1420.00,1407.12
+2026-10,S20,Post Lane,99,Actual (AC),total,0.00,9570.00,6952.45
+2026-10,S21,Spring Road,0,Budget (BU),total,9550.00,9550.00,6818.14
+2026-10,S21,Spring Road,1,Net sales,account,-3852.60,69930.00,66077.40
+2026-10,S21,Spring Road,2,Cost of goods,account,1960.70,36450.00,34489.30
+2026-10,S21,Spring Road,3,Shrinkage,account,-164.53,700.00,864.53
+2026-10,S21,Spring Road,4,Staff cost,account,-284.46,12910.00,13194.46
+2026-10,S21,Spring Road,5,Rent,account,0.00,6670.00,6670.00
+2026-10,S21,Spring Road,6,Energy,account,-298.73,840.00,1138.73
+2026-10,S21,Spring Road,7,Marketing,account,-18.04,720.00,738.04
+2026-10,S21,Spring Road,8,Freight,account,-74.12,670.00,744.12
+2026-10,S21,Spring Road,9,Other store costs,account,-0.08,1420.00,1420.08
+2026-10,S21,Spring Road,99,Actual (AC),total,0.00,9550.00,6818.14
+2026-10,S22,Bell Yard,0,Budget (BU),total,9510.00,9510.00,6646.89
+2026-10,S22,Bell Yard,1,Net sales,account,-4433.70,69930.00,65496.30
+2026-10,S22,Bell Yard,2,Cost of goods,account,2289.21,36490.00,34200.79
+2026-10,S22,Bell Yard,3,Shrinkage,account,-8.82,700.00,708.82
+2026-10,S22,Bell Yard,4,Staff cost,account,-316.26,12910.00,13226.26
+2026-10,S22,Bell Yard,5,Rent,account,0.00,6670.00,6670.00
+2026-10,S22,Bell Yard,6,Energy,account,-301.97,840.00,1141.97
+2026-10,S22,Bell Yard,7,Marketing,account,8.56,720.00,711.44
+2026-10,S22,Bell Yard,8,Freight,account,-93.20,670.00,763.20
+2026-10,S22,Bell Yard,9,Other store costs,account,-6.93,1420.00,1426.93
+2026-10,S22,Bell Yard,99,Actual (AC),total,0.00,9510.00,6646.89
+2026-10,S23,Quarry Street,0,Budget (BU),total,9680.00,9680.00,5700.60
+2026-10,S23,Quarry Street,1,Net sales,account,-6638.00,69930.00,63292.00
+2026-10,S23,Quarry Street,2,Cost of goods,account,3506.71,36320.00,32813.29
+2026-10,S23,Quarry Street,3,Shrinkage,account,51.49,700.00,648.51
+2026-10,S23,Quarry Street,4,Staff cost,account,-501.33,12910.00,13411.33
+2026-10,S23,Quarry Street,5,Rent,account,0.00,6670.00,6670.00
+2026-10,S23,Quarry Street,6,Energy,account,-301.15,840.00,1141.15
+2026-10,S23,Quarry Street,7,Marketing,account,-5.98,720.00,725.98
+2026-10,S23,Quarry Street,8,Freight,account,-105.92,670.00,775.92
+2026-10,S23,Quarry Street,9,Other store costs,account,14.78,1420.00,1405.22
+2026-10,S23,Quarry Street,99,Actual (AC),total,0.00,9680.00,5700.60
+2026-10,S24,Lake View,0,Budget (BU),total,9650.00,9650.00,7875.27
+2026-10,S24,Lake View,1,Net sales,account,-1963.60,69930.00,67966.40
+2026-10,S24,Lake View,2,Cost of goods,account,959.80,36350.00,35390.20
+2026-10,S24,Lake View,3,Shrinkage,account,-114.30,700.00,814.30
+2026-10,S24,Lake View,4,Staff cost,account,-295.90,12910.00,13205.90
+2026-10,S24,Lake View,5,Rent,account,0.00,6670.00,6670.00
+2026-10,S24,Lake View,6,Energy,account,-297.79,840.00,1137.79
+2026-10,S24,Lake View,7,Marketing,account,-13.58,720.00,733.58
+2026-10,S24,Lake View,8,Freight,account,-67.76,670.00,737.76
+2026-10,S24,Lake View,9,Other store costs,account,18.40,1420.00,1401.60
+2026-10,S24,Lake View,99,Actual (AC),total,0.00,9650.00,7875.27
+2026-10,WEB,Webshop,0,Budget (BU),total,97680.00,97680.00,64161.73
+2026-10,WEB,Webshop,1,Net sales,account,-44618.40,437080.00,392461.60
+2026-10,WEB,Webshop,2,Cost of goods,account,21438.70,227480.00,206041.30
+2026-10,WEB,Webshop,3,Shrinkage,account,395.40,2620.00,2224.60
+2026-10,WEB,Webshop,4,Staff cost,account,-1759.97,36290.00,38049.97
+2026-10,WEB,Webshop,5,Rent,account,0.00,0.00,0.00
+2026-10,WEB,Webshop,6,Energy,account,0.00,0.00,0.00
+2026-10,WEB,Webshop,7,Marketing,account,-447.33,18750.00,19197.33
+2026-10,WEB,Webshop,8,Freight,account,-8632.88,44760.00,53392.88
+2026-10,WEB,Webshop,9,Other store costs,account,106.21,9500.00,9393.79
+2026-10,WEB,Webshop,99,Actual (AC),total,0.00,97680.00,64161.73
+2026-11,S01,Harbour Street,0,Budget (BU),total,35200.00,35200.00,32217.29
+2026-11,S01,Harbour Street,1,Net sales,account,-23041.60,311950.00,288908.40
+2026-11,S01,Harbour Street,2,Cost of goods,account,24007.15,172720.00,148712.85
+2026-11,S01,Harbour Street,3,Shrinkage,account,377.77,3120.00,2742.23
+2026-11,S01,Harbour Street,4,Staff cost,account,-1465.48,51430.00,52895.48
+2026-11,S01,Harbour Street,5,Rent,account,-1189.86,28330.00,29519.86
+2026-11,S01,Harbour Street,6,Energy,account,-1260.22,4330.00,5590.22
+2026-11,S01,Harbour Street,7,Marketing,account,-64.67,7960.00,8024.67
+2026-11,S01,Harbour Street,8,Freight,account,-305.48,2830.00,3135.48
+2026-11,S01,Harbour Street,9,Other store costs,account,-40.32,6030.00,6070.32
+2026-11,S01,Harbour Street,99,Actual (AC),total,0.00,35200.00,32217.29
+2026-11,S02,Station Square,0,Budget (BU),total,35060.00,35060.00,26649.78
+2026-11,S02,Station Square,1,Net sales,account,-27429.80,311950.00,284520.20
+2026-11,S02,Station Square,2,Cost of goods,account,26371.12,172860.00,146488.88
+2026-11,S02,Station Square,3,Shrinkage,account,-215.24,3120.00,3335.24
+2026-11,S02,Station Square,4,Staff cost,account,-1228.26,51430.00,52658.26
+2026-11,S02,Station Square,5,Rent,account,-1189.86,28330.00,29519.86
+2026-11,S02,Station Square,6,Energy,account,-1352.26,4330.00,5682.26
+2026-11,S02,Station Square,7,Marketing,account,-3040.16,7960.00,11000.16
+2026-11,S02,Station Square,8,Freight,account,-241.88,2830.00,3071.88
+2026-11,S02,Station Square,9,Other store costs,account,-83.88,6030.00,6113.88
+2026-11,S02,Station Square,99,Actual (AC),total,0.00,35060.00,26649.78
+2026-11,S03,North Gate,0,Budget (BU),total,35460.00,35460.00,31193.30
+2026-11,S03,North Gate,1,Net sales,account,-23779.70,311950.00,288170.30
+2026-11,S03,North Gate,2,Cost of goods,account,24230.65,172460.00,148229.35
+2026-11,S03,North Gate,3,Shrinkage,account,-65.76,3120.00,3185.76
+2026-11,S03,North Gate,4,Staff cost,account,-1897.96,51430.00,53327.96
+2026-11,S03,North Gate,5,Rent,account,-1189.86,28330.00,29519.86
+2026-11,S03,North Gate,6,Energy,account,-1279.79,4330.00,5609.79
+2026-11,S03,North Gate,7,Marketing,account,3061.53,7960.00,4898.47
+2026-11,S03,North Gate,8,Freight,account,-241.88,2830.00,3071.88
+2026-11,S03,North Gate,9,Other store costs,account,-3103.93,6030.00,9133.93
+2026-11,S03,North Gate,99,Actual (AC),total,0.00,35460.00,31193.30
+2026-11,S04,River Park,0,Budget (BU),total,35190.00,35190.00,32056.06
+2026-11,S04,River Park,1,Net sales,account,-24562.80,311950.00,287387.20
+2026-11,S04,River Park,2,Cost of goods,account,24759.05,172730.00,147970.95
+2026-11,S04,River Park,3,Shrinkage,account,318.58,3120.00,2801.42
+2026-11,S04,River Park,4,Staff cost,account,-1204.09,51430.00,52634.09
+2026-11,S04,River Park,5,Rent,account,-1189.86,28330.00,29519.86
+2026-11,S04,River Park,6,Energy,account,-1099.92,4330.00,5429.92
+2026-11,S04,River Park,7,Marketing,account,-42.12,7960.00,8002.12
+2026-11,S04,River Park,8,Freight,account,-159.20,2830.00,2989.20
+2026-11,S04,River Park,9,Other store costs,account,46.42,6030.00,5983.58
+2026-11,S04,River Park,99,Actual (AC),total,0.00,35190.00,32056.06
+2026-11,S05,Old Market,0,Budget (BU),total,34980.00,34980.00,28353.87
+2026-11,S05,Old Market,1,Net sales,account,-23682.90,311950.00,288267.10
+2026-11,S05,Old Market,2,Cost of goods,account,24463.95,172940.00,148476.05
+2026-11,S05,Old Market,3,Shrinkage,account,-339.34,3120.00,3459.34
+2026-11,S05,Old Market,4,Staff cost,account,-1033.64,51430.00,52463.64
+2026-11,S05,Old Market,5,Rent,account,-1189.86,28330.00,29519.86
+2026-11,S05,Old Market,6,Energy,account,-4577.63,4330.00,8907.63
+2026-11,S05,Old Market,7,Marketing,account,-10.45,7960.00,7970.45
+2026-11,S05,Old Market,8,Freight,account,-229.16,2830.00,3059.16
+2026-11,S05,Old Market,9,Other store costs,account,-27.10,6030.00,6057.10
+2026-11,S05,Old Market,99,Actual (AC),total,0.00,34980.00,28353.87
+2026-11,S06,Castle Road,0,Budget (BU),total,35080.00,35080.00,25070.29
+2026-11,S06,Castle Road,1,Net sales,account,-26555.10,311950.00,285394.90
+2026-11,S06,Castle Road,2,Cost of goods,account,25855.40,172840.00,146984.60
+2026-11,S06,Castle Road,3,Shrinkage,account,597.01,3120.00,2522.99
+2026-11,S06,Castle Road,4,Staff cost,account,-7022.85,51430.00,58452.85
+2026-11,S06,Castle Road,5,Rent,account,-1189.86,28330.00,29519.86
+2026-11,S06,Castle Road,6,Energy,account,-1350.27,4330.00,5680.27
+2026-11,S06,Castle Road,7,Marketing,account,-57.80,7960.00,8017.80
+2026-11,S06,Castle Road,8,Freight,account,-286.40,2830.00,3116.40
+2026-11,S06,Castle Road,9,Other store costs,account,0.16,6030.00,6029.84
+2026-11,S06,Castle Road,99,Actual (AC),total,0.00,35080.00,25070.29
+2026-11,S07,Mill Lane,0,Budget (BU),total,16800.00,16800.00,-2305.10
+2026-11,S07,Mill Lane,1,Net sales,account,-47486.90,151390.00,103903.10
+2026-11,S07,Mill Lane,2,Cost of goods,account,30604.07,84040.00,53435.93
+2026-11,S07,Mill Lane,3,Shrinkage,account,117.95,1510.00,1392.05
+2026-11,S07,Mill Lane,4,Staff cost,account,-891.49,24960.00,25851.49
+2026-11,S07,Mill Lane,5,Rent,account,-577.50,13750.00,14327.50
+2026-11,S07,Mill Lane,6,Energy,account,-705.38,2160.00,2865.38
+2026-11,S07,Mill Lane,7,Marketing,account,-81.53,3860.00,3941.53
+2026-11,S07,Mill Lane,8,Freight,account,-63.72,1380.00,1443.72
+2026-11,S07,Mill Lane,9,Other store costs,account,-20.60,2930.00,2950.60
+2026-11,S07,Mill Lane,99,Actual (AC),total,0.00,16800.00,-2305.10
+2026-11,S08,Garden Row,0,Budget (BU),total,16970.00,16970.00,11580.90
+2026-11,S08,Garden Row,1,Net sales,account,-18653.70,151390.00,132736.30
+2026-11,S08,Garden Row,2,Cost of goods,account,15528.74,83870.00,68341.26
+2026-11,S08,Garden Row,3,Shrinkage,account,175.85,1510.00,1334.15
+2026-11,S08,Garden Row,4,Staff cost,account,-1023.78,24960.00,25983.78
+2026-11,S08,Garden Row,5,Rent,account,-577.50,13750.00,14327.50
+2026-11,S08,Garden Row,6,Energy,account,-666.55,2160.00,2826.55
+2026-11,S08,Garden Row,7,Marketing,account,-11.79,3860.00,3871.79
+2026-11,S08,Garden Row,8,Freight,account,-171.84,1380.00,1551.84
+2026-11,S08,Garden Row,9,Other store costs,account,11.47,2930.00,2918.53
+2026-11,S08,Garden Row,99,Actual (AC),total,0.00,16970.00,11580.90
+2026-11,S09,Bridge Street,0,Budget (BU),total,17040.00,17040.00,13350.35
+2026-11,S09,Bridge Street,1,Net sales,account,-15864.50,151390.00,135525.50
+2026-11,S09,Bridge Street,2,Cost of goods,account,14182.12,83800.00,69617.88
+2026-11,S09,Bridge Street,3,Shrinkage,account,-174.46,1510.00,1684.46
+2026-11,S09,Bridge Street,4,Staff cost,account,-513.07,24960.00,25473.07
+2026-11,S09,Bridge Street,5,Rent,account,-577.50,13750.00,14327.50
+2026-11,S09,Bridge Street,6,Energy,account,-617.01,2160.00,2777.01
+2026-11,S09,Bridge Street,7,Marketing,account,26.01,3860.00,3833.99
+2026-11,S09,Bridge Street,8,Freight,account,-146.40,1380.00,1526.40
+2026-11,S09,Bridge Street,9,Other store costs,account,-4.84,2930.00,2934.84
+2026-11,S09,Bridge Street,99,Actual (AC),total,0.00,17040.00,13350.35
+2026-11,S10,Orchard Way,0,Budget (BU),total,17050.00,17050.00,11882.65
+2026-11,S10,Orchard Way,1,Net sales,account,-18334.20,151390.00,133055.80
+2026-11,S10,Orchard Way,2,Cost of goods,account,15309.63,83790.00,68480.37
+2026-11,S10,Orchard Way,3,Shrinkage,account,-159.98,1510.00,1669.98
+2026-11,S10,Orchard Way,4,Staff cost,account,-579.85,24960.00,25539.85
+2026-11,S10,Orchard Way,5,Rent,account,-577.50,13750.00,14327.50
+2026-11,S10,Orchard Way,6,Energy,account,-756.09,2160.00,2916.09
+2026-11,S10,Orchard Way,7,Marketing,account,3.78,3860.00,3856.22
+2026-11,S10,Orchard Way,8,Freight,account,-82.80,1380.00,1462.80
+2026-11,S10,Orchard Way,9,Other store costs,account,9.66,2930.00,2920.34
+2026-11,S10,Orchard Way,99,Actual (AC),total,0.00,17050.00,11882.65
+2026-11,S11,Theatre Square,0,Budget (BU),total,16790.00,16790.00,20528.92
+2026-11,S11,Theatre Square,1,Net sales,account,1663.10,151390.00,153053.10
+2026-11,S11,Theatre Square,2,Cost of goods,account,4163.98,84050.00,79886.02
+2026-11,S11,Theatre Square,3,Shrinkage,account,203.22,1510.00,1306.78
+2026-11,S11,Theatre Square,4,Staff cost,account,-1000.25,24960.00,25960.25
+2026-11,S11,Theatre Square,5,Rent,account,-577.50,13750.00,14327.50
+2026-11,S11,Theatre Square,6,Energy,account,-601.98,2160.00,2761.98
+2026-11,S11,Theatre Square,7,Marketing,account,-2.76,3860.00,3862.76
+2026-11,S11,Theatre Square,8,Freight,account,-120.96,1380.00,1500.96
+2026-11,S11,Theatre Square,9,Other store costs,account,12.07,2930.00,2917.93
+2026-11,S11,Theatre Square,99,Actual (AC),total,0.00,16790.00,20528.92
+2026-11,S12,Canal Side,0,Budget (BU),total,16900.00,16900.00,15143.16
+2026-11,S12,Canal Side,1,Net sales,account,-12132.20,151390.00,139257.80
+2026-11,S12,Canal Side,2,Cost of goods,account,12248.71,83940.00,71691.29
+2026-11,S12,Canal Side,3,Shrinkage,account,94.07,1510.00,1415.93
+2026-11,S12,Canal Side,4,Staff cost,account,-603.38,24960.00,25563.38
+2026-11,S12,Canal Side,5,Rent,account,-577.50,13750.00,14327.50
+2026-11,S12,Canal Side,6,Energy,account,-611.09,2160.00,2771.09
+2026-11,S12,Canal Side,7,Marketing,account,-17.31,3860.00,3877.31
+2026-11,S12,Canal Side,8,Freight,account,-127.32,1380.00,1507.32
+2026-11,S12,Canal Side,9,Other store costs,account,-30.82,2930.00,2960.82
+2026-11,S12,Canal Side,99,Actual (AC),total,0.00,16900.00,15143.16
+2026-11,S13,Church Hill,0,Budget (BU),total,17250.00,17250.00,12984.62
+2026-11,S13,Church Hill,1,Net sales,account,-16731.30,151390.00,134658.70
+2026-11,S13,Church Hill,2,Cost of goods,account,14448.17,83590.00,69141.83
+2026-11,S13,Church Hill,3,Shrinkage,account,-138.40,1510.00,1648.40
+2026-11,S13,Church Hill,4,Staff cost,account,-570.31,24960.00,25530.31
+2026-11,S13,Church Hill,5,Rent,account,-577.50,13750.00,14327.50
+2026-11,S13,Church Hill,6,Energy,account,-680.25,2160.00,2840.25
+2026-11,S13,Church Hill,7,Marketing,account,-13.79,3860.00,3873.79
+2026-11,S13,Church Hill,8,Freight,account,-57.36,1380.00,1437.36
+2026-11,S13,Church Hill,9,Other store costs,account,55.36,2930.00,2874.64
+2026-11,S13,Church Hill,99,Actual (AC),total,0.00,17250.00,12984.62
+2026-11,S14,Linden Avenue,0,Budget (BU),total,16920.00,16920.00,10630.34
+2026-11,S14,Linden Avenue,1,Net sales,account,-20819.20,151390.00,130570.80
+2026-11,S14,Linden Avenue,2,Cost of goods,account,16617.26,83920.00,67302.74
+2026-11,S14,Linden Avenue,3,Shrinkage,account,128.35,1510.00,1381.65
+2026-11,S14,Linden Avenue,4,Staff cost,account,-740.76,24960.00,25700.76
+2026-11,S14,Linden Avenue,5,Rent,account,-577.50,13750.00,14327.50
+2026-11,S14,Linden Avenue,6,Energy,account,-771.81,2160.00,2931.81
+2026-11,S14,Linden Avenue,7,Marketing,account,-28.36,3860.00,3888.36
+2026-11,S14,Linden Avenue,8,Freight,account,-89.16,1380.00,1469.16
+2026-11,S14,Linden Avenue,9,Other store costs,account,-8.48,2930.00,2938.48
+2026-11,S14,Linden Avenue,99,Actual (AC),total,0.00,16920.00,10630.34
+2026-11,S15,South Gate,0,Budget (BU),total,17220.00,17220.00,11087.53
+2026-11,S15,South Gate,1,Net sales,account,-12869.80,151390.00,138520.20
+2026-11,S15,South Gate,2,Cost of goods,account,12543.38,83620.00,71076.62
+2026-11,S15,South Gate,3,Shrinkage,account,-3976.39,1510.00,5486.39
+2026-11,S15,South Gate,4,Staff cost,account,-626.92,24960.00,25586.92
+2026-11,S15,South Gate,5,Rent,account,-577.50,13750.00,14327.50
+2026-11,S15,South Gate,6,Energy,account,-678.84,2160.00,2838.84
+2026-11,S15,South Gate,7,Marketing,account,154.99,3860.00,3705.01
+2026-11,S15,South Gate,8,Freight,account,-152.76,1380.00,1532.76
+2026-11,S15,South Gate,9,Other store costs,account,51.37,2930.00,2878.63
+2026-11,S15,South Gate,99,Actual (AC),total,0.00,17220.00,11087.53
+2026-11,S16,Fountain Place,0,Budget (BU),total,17090.00,17090.00,13309.78
+2026-11,S16,Fountain Place,1,Net sales,account,-16071.30,151390.00,135318.70
+2026-11,S16,Fountain Place,2,Cost of goods,account,14086.90,83750.00,69663.10
+2026-11,S16,Fountain Place,3,Shrinkage,account,34.97,1510.00,1475.03
+2026-11,S16,Fountain Place,4,Staff cost,account,-413.22,24960.00,25373.22
+2026-11,S16,Fountain Place,5,Rent,account,-577.50,13750.00,14327.50
+2026-11,S16,Fountain Place,6,Energy,account,-718.91,2160.00,2878.91
+2026-11,S16,Fountain Place,7,Marketing,account,-11.72,3860.00,3871.72
+2026-11,S16,Fountain Place,8,Freight,account,-120.96,1380.00,1500.96
+2026-11,S16,Fountain Place,9,Other store costs,account,11.52,2930.00,2918.48
+2026-11,S16,Fountain Place,99,Actual (AC),total,0.00,17090.00,13309.78
+2026-11,S17,Tower Street,0,Budget (BU),total,16890.00,16890.00,15519.81
+2026-11,S17,Tower Street,1,Net sales,account,-11098.40,151390.00,140291.60
+2026-11,S17,Tower Street,2,Cost of goods,account,11553.88,83950.00,72396.12
+2026-11,S17,Tower Street,3,Shrinkage,account,107.70,1510.00,1402.30
+2026-11,S17,Tower Street,4,Staff cost,account,-401.14,24960.00,25361.14
+2026-11,S17,Tower Street,5,Rent,account,-577.50,13750.00,14327.50
+2026-11,S17,Tower Street,6,Energy,account,-735.82,2160.00,2895.82
+2026-11,S17,Tower Street,7,Marketing,account,-52.52,3860.00,3912.52
+2026-11,S17,Tower Street,8,Freight,account,-165.48,1380.00,1545.48
+2026-11,S17,Tower Street,9,Other store costs,account,-0.91,2930.00,2930.91
+2026-11,S17,Tower Street,99,Actual (AC),total,0.00,16890.00,15519.81
+2026-11,S18,Meadow Park,0,Budget (BU),total,17200.00,17200.00,13536.66
+2026-11,S18,Meadow Park,1,Net sales,account,-14658.90,151390.00,136731.10
+2026-11,S18,Meadow Park,2,Cost of goods,account,13459.50,83640.00,70180.50
+2026-11,S18,Meadow Park,3,Shrinkage,account,-23.87,1510.00,1533.87
+2026-11,S18,Meadow Park,4,Staff cost,account,-1149.71,24960.00,26109.71
+2026-11,S18,Meadow Park,5,Rent,account,-577.50,13750.00,14327.50
+2026-11,S18,Meadow Park,6,Energy,account,-639.19,2160.00,2799.19
+2026-11,S18,Meadow Park,7,Marketing,account,-12.02,3860.00,3872.02
+2026-11,S18,Meadow Park,8,Freight,account,-89.16,1380.00,1469.16
+2026-11,S18,Meadow Park,9,Other store costs,account,27.51,2930.00,2902.49
+2026-11,S18,Meadow Park,99,Actual (AC),total,0.00,17200.00,13536.66
+2026-11,S19,Willow Corner,0,Budget (BU),total,8260.00,8260.00,6289.31
+2026-11,S19,Willow Corner,1,Net sales,account,-7499.50,73400.00,65900.50
+2026-11,S19,Willow Corner,2,Cost of goods,account,6746.15,40600.00,33853.85
+2026-11,S19,Willow Corner,3,Shrinkage,account,-34.59,730.00,764.59
+2026-11,S19,Willow Corner,4,Staff cost,account,-396.13,12100.00,12496.13
+2026-11,S19,Willow Corner,5,Rent,account,-280.14,6670.00,6950.14
+2026-11,S19,Willow Corner,6,Energy,account,-358.51,1080.00,1438.51
+2026-11,S19,Willow Corner,7,Marketing,account,-36.69,1870.00,1906.69
+2026-11,S19,Willow Corner,8,Freight,account,-86.84,670.00,756.84
+2026-11,S19,Willow Corner,9,Other store costs,account,-24.44,1420.00,1444.44
+2026-11,S19,Willow Corner,99,Actual (AC),total,0.00,8260.00,6289.31
+2026-11,S20,Post Lane,0,Budget (BU),total,8290.00,8290.00,7072.02
+2026-11,S20,Post Lane,1,Net sales,account,-5964.60,73400.00,67435.40
+2026-11,S20,Post Lane,2,Cost of goods,account,6047.75,40570.00,34522.25
+2026-11,S20,Post Lane,3,Shrinkage,account,-249.06,730.00,979.06
+2026-11,S20,Post Lane,4,Staff cost,account,-430.47,12100.00,12530.47
+2026-11,S20,Post Lane,5,Rent,account,-280.14,6670.00,6950.14
+2026-11,S20,Post Lane,6,Energy,account,-344.05,1080.00,1424.05
+2026-11,S20,Post Lane,7,Marketing,account,38.51,1870.00,1831.49
+2026-11,S20,Post Lane,8,Freight,account,-29.60,670.00,699.60
+2026-11,S20,Post Lane,9,Other store costs,account,-6.32,1420.00,1426.32
+2026-11,S20,Post Lane,99,Actual (AC),total,0.00,8290.00,7072.02
+2026-11,S21,Spring Road,0,Budget (BU),total,8270.00,8270.00,6835.84
+2026-11,S21,Spring Road,1,Net sales,account,-7190.90,73400.00,66209.10
+2026-11,S21,Spring Road,2,Cost of goods,account,6577.69,40590.00,34012.31
+2026-11,S21,Spring Road,3,Shrinkage,account,171.78,730.00,558.22
+2026-11,S21,Spring Road,4,Staff cost,account,-306.45,12100.00,12406.45
+2026-11,S21,Spring Road,5,Rent,account,-280.14,6670.00,6950.14
+2026-11,S21,Spring Road,6,Energy,account,-302.53,1080.00,1382.53
+2026-11,S21,Spring Road,7,Marketing,account,-17.45,1870.00,1887.45
+2026-11,S21,Spring Road,8,Freight,account,-80.48,670.00,750.48
+2026-11,S21,Spring Road,9,Other store costs,account,-5.68,1420.00,1425.68
+2026-11,S21,Spring Road,99,Actual (AC),total,0.00,8270.00,6835.84
+2026-11,S22,Bell Yard,0,Budget (BU),total,8190.00,8190.00,7284.84
+2026-11,S22,Bell Yard,1,Net sales,account,-6023.40,73400.00,67376.60
+2026-11,S22,Bell Yard,2,Cost of goods,account,6009.37,40670.00,34660.63
+2026-11,S22,Bell Yard,3,Shrinkage,account,119.85,730.00,610.15
+2026-11,S22,Bell Yard,4,Staff cost,account,-330.62,12100.00,12430.62
+2026-11,S22,Bell Yard,5,Rent,account,-280.14,6670.00,6950.14
+2026-11,S22,Bell Yard,6,Energy,account,-345.50,1080.00,1425.50
+2026-11,S22,Bell Yard,7,Marketing,account,0.18,1870.00,1869.82
+2026-11,S22,Bell Yard,8,Freight,account,-29.60,670.00,699.60
+2026-11,S22,Bell Yard,9,Other store costs,account,-25.30,1420.00,1445.30
+2026-11,S22,Bell Yard,99,Actual (AC),total,0.00,8190.00,7284.84
+2026-11,S23,Quarry Street,0,Budget (BU),total,8400.00,8400.00,7108.68
+2026-11,S23,Quarry Street,1,Net sales,account,-5454.50,73400.00,67945.50
+2026-11,S23,Quarry Street,2,Cost of goods,account,5520.73,40460.00,34939.27
+2026-11,S23,Quarry Street,3,Shrinkage,account,-116.28,730.00,846.28
+2026-11,S23,Quarry Street,4,Staff cost,account,-490.89,12100.00,12590.89
+2026-11,S23,Quarry Street,5,Rent,account,-280.14,6670.00,6950.14
+2026-11,S23,Quarry Street,6,Energy,account,-339.56,1080.00,1419.56
+2026-11,S23,Quarry Street,7,Marketing,account,-39.18,1870.00,1909.18
+2026-11,S23,Quarry Street,8,Freight,account,-74.12,670.00,744.12
+2026-11,S23,Quarry Street,9,Other store costs,account,-17.38,1420.00,1437.38
+2026-11,S23,Quarry Street,99,Actual (AC),total,0.00,8400.00,7108.68
+2026-11,S24,Lake View,0,Budget (BU),total,8350.00,8350.00,7976.15
+2026-11,S24,Lake View,1,Net sales,account,-4886.80,73400.00,68513.20
+2026-11,S24,Lake View,2,Cost of goods,account,5397.26,40510.00,35112.74
+2026-11,S24,Lake View,3,Shrinkage,account,28.68,730.00,701.32
+2026-11,S24,Lake View,4,Staff cost,account,-252.39,12100.00,12352.39
+2026-11,S24,Lake View,5,Rent,account,-280.14,6670.00,6950.14
+2026-11,S24,Lake View,6,Energy,account,-344.12,1080.00,1424.12
+2026-11,S24,Lake View,7,Marketing,account,-10.79,1870.00,1880.79
+2026-11,S24,Lake View,8,Freight,account,-23.24,670.00,693.24
+2026-11,S24,Lake View,9,Other store costs,account,-2.31,1420.00,1422.31
+2026-11,S24,Lake View,99,Actual (AC),total,0.00,8350.00,7976.15
+2026-11,WEB,Webshop,0,Budget (BU),total,58210.00,58210.00,51159.08
+2026-11,WEB,Webshop,1,Net sales,account,-1320.24,458750.00,457429.76
+2026-11,WEB,Webshop,2,Cost of goods,account,946.12,250140.00,249193.88
+2026-11,WEB,Webshop,3,Shrinkage,account,-223.77,2750.00,2973.77
+2026-11,WEB,Webshop,4,Staff cost,account,-1296.20,36030.00,37326.20
+2026-11,WEB,Webshop,5,Rent,account,0.00,0.00,0.00
+2026-11,WEB,Webshop,6,Energy,account,0.00,0.00,0.00
+2026-11,WEB,Webshop,7,Marketing,account,-326.58,48750.00,49076.58
+2026-11,WEB,Webshop,8,Freight,account,-4503.80,53370.00,57873.80
+2026-11,WEB,Webshop,9,Other store costs,account,-326.45,9500.00,9826.45
+2026-11,WEB,Webshop,99,Actual (AC),total,0.00,58210.00,51159.08
+2026-12,S01,Harbour Street,0,Budget (BU),total,57160.00,57160.00,52122.05
+2026-12,S01,Harbour Street,1,Net sales,account,72.30,333200.00,333272.30
+2026-12,S01,Harbour Street,2,Cost of goods,account,-84.99,171480.00,171564.99
+2026-12,S01,Harbour Street,3,Shrinkage,account,173.84,3330.00,3156.16
+2026-12,S01,Harbour Street,4,Staff cost,account,-1106.51,51270.00,52376.51
+2026-12,S01,Harbour Street,5,Rent,account,-1189.86,28330.00,29519.86
+2026-12,S01,Harbour Street,6,Energy,account,-2531.90,4810.00,7341.90
+2026-12,S01,Harbour Street,7,Marketing,account,40.71,7960.00,7919.29
+2026-12,S01,Harbour Street,8,Freight,account,-330.92,2830.00,3160.92
+2026-12,S01,Harbour Street,9,Other store costs,account,-80.62,6030.00,6110.62
+2026-12,S01,Harbour Street,99,Actual (AC),total,0.00,57160.00,52122.05
+2026-12,S02,Station Square,0,Budget (BU),total,57010.00,57010.00,27564.34
+2026-12,S02,Station Square,1,Net sales,account,-48100.30,333200.00,285099.70
+2026-12,S02,Station Square,2,Cost of goods,account,24775.87,171630.00,146854.13
+2026-12,S02,Station Square,3,Shrinkage,account,19.39,3330.00,3310.61
+2026-12,S02,Station Square,4,Staff cost,account,-2344.16,51270.00,53614.16
+2026-12,S02,Station Square,5,Rent,account,-1189.86,28330.00,29519.86
+2026-12,S02,Station Square,6,Energy,account,-2577.23,4810.00,7387.23
+2026-12,S02,Station Square,7,Marketing,account,142.11,7960.00,7817.89
+2026-12,S02,Station Square,8,Freight,account,-140.12,2830.00,2970.12
+2026-12,S02,Station Square,9,Other store costs,account,-31.36,6030.00,6061.36
+2026-12,S02,Station Square,99,Actual (AC),total,0.00,57010.00,27564.34
+2026-12,S03,North Gate,0,Budget (BU),total,57410.00,57410.00,48047.44
+2026-12,S03,North Gate,1,Net sales,account,-394.50,333200.00,332805.50
+2026-12,S03,North Gate,2,Cost of goods,account,232.69,171230.00,170997.31
+2026-12,S03,North Gate,3,Shrinkage,account,6.26,3330.00,3323.74
+2026-12,S03,North Gate,4,Staff cost,account,-5138.72,51270.00,56408.72
+2026-12,S03,North Gate,5,Rent,account,-1189.86,28330.00,29519.86
+2026-12,S03,North Gate,6,Energy,account,-2547.49,4810.00,7357.49
+2026-12,S03,North Gate,7,Marketing,account,-44.96,7960.00,8004.96
+2026-12,S03,North Gate,8,Freight,account,-241.88,2830.00,3071.88
+2026-12,S03,North Gate,9,Other store costs,account,-44.10,6030.00,6074.10
+2026-12,S03,North Gate,99,Actual (AC),total,0.00,57410.00,48047.44
+2026-12,S04,River Park,0,Budget (BU),total,57150.00,57150.00,54786.51
+2026-12,S04,River Park,1,Net sales,account,5474.60,333200.00,338674.60
+2026-12,S04,River Park,2,Cost of goods,account,-2729.65,171490.00,174219.65
+2026-12,S04,River Park,3,Shrinkage,account,319.15,3330.00,3010.85
+2026-12,S04,River Park,4,Staff cost,account,-1816.92,51270.00,53086.92
+2026-12,S04,River Park,5,Rent,account,-1189.86,28330.00,29519.86
+2026-12,S04,River Park,6,Energy,account,-2397.72,4810.00,7207.72
+2026-12,S04,River Park,7,Marketing,account,118.76,7960.00,7841.24
+2026-12,S04,River Park,8,Freight,account,-76.52,2830.00,2906.52
+2026-12,S04,River Park,9,Other store costs,account,-65.33,6030.00,6095.33
+2026-12,S04,River Park,99,Actual (AC),total,0.00,57150.00,54786.51
+2026-12,S05,Old Market,0,Budget (BU),total,56940.00,56940.00,48155.00
+2026-12,S05,Old Market,1,Net sales,account,-1120.70,333200.00,332079.30
+2026-12,S05,Old Market,2,Cost of goods,account,672.82,171700.00,171027.18
+2026-12,S05,Old Market,3,Shrinkage,account,119.43,3330.00,3210.57
+2026-12,S05,Old Market,4,Staff cost,account,-1435.32,51270.00,52705.32
+2026-12,S05,Old Market,5,Rent,account,-1189.86,28330.00,29519.86
+2026-12,S05,Old Market,6,Energy,account,-2407.07,4810.00,7217.07
+2026-12,S05,Old Market,7,Marketing,account,-3023.33,7960.00,10983.33
+2026-12,S05,Old Market,8,Freight,account,-305.48,2830.00,3135.48
+2026-12,S05,Old Market,9,Other store costs,account,-95.49,6030.00,6125.49
+2026-12,S05,Old Market,99,Actual (AC),total,0.00,56940.00,48155.00
+2026-12,S06,Castle Road,0,Budget (BU),total,57030.00,57030.00,49431.10
+2026-12,S06,Castle Road,1,Net sales,account,-2515.70,333200.00,330684.30
+2026-12,S06,Castle Road,2,Cost of goods,account,1237.16,171610.00,170372.84
+2026-12,S06,Castle Road,3,Shrinkage,account,-287.00,3330.00,3617.00
+2026-12,S06,Castle Road,4,Staff cost,account,-2184.53,51270.00,53454.53
+2026-12,S06,Castle Road,5,Rent,account,-1189.86,28330.00,29519.86
+2026-12,S06,Castle Road,6,Energy,account,-2528.52,4810.00,7338.52
+2026-12,S06,Castle Road,7,Marketing,account,95.02,7960.00,7864.98
+2026-12,S06,Castle Road,8,Freight,account,-197.36,2830.00,3027.36
+2026-12,S06,Castle Road,9,Other store costs,account,-28.11,6030.00,6058.11
+2026-12,S06,Castle Road,99,Actual (AC),total,0.00,57030.00,49431.10
+2026-12,S07,Mill Lane,0,Budget (BU),total,27450.00,27450.00,23601.39
+2026-12,S07,Mill Lane,1,Net sales,account,-1432.00,161700.00,160268.00
+2026-12,S07,Mill Lane,2,Cost of goods,account,771.53,83430.00,82658.47
+2026-12,S07,Mill Lane,3,Shrinkage,account,-81.61,1620.00,1701.61
+2026-12,S07,Mill Lane,4,Staff cost,account,-1047.81,24880.00,25927.81
+2026-12,S07,Mill Lane,5,Rent,account,-577.50,13750.00,14327.50
+2026-12,S07,Mill Lane,6,Energy,account,-1308.65,2400.00,3708.65
+2026-12,S07,Mill Lane,7,Marketing,account,21.65,3860.00,3838.35
+2026-12,S07,Mill Lane,8,Freight,account,-203.64,1380.00,1583.64
+2026-12,S07,Mill Lane,9,Other store costs,account,9.42,2930.00,2920.58
+2026-12,S07,Mill Lane,99,Actual (AC),total,0.00,27450.00,23601.39
+2026-12,S08,Garden Row,0,Budget (BU),total,27610.00,27610.00,19316.03
+2026-12,S08,Garden Row,1,Net sales,account,-12833.80,161700.00,148866.20
+2026-12,S08,Garden Row,2,Cost of goods,account,6706.38,83270.00,76563.62
+2026-12,S08,Garden Row,3,Shrinkage,account,461.70,1620.00,1158.30
+2026-12,S08,Garden Row,4,Staff cost,account,-812.49,24880.00,25692.49
+2026-12,S08,Garden Row,5,Rent,account,-577.50,13750.00,14327.50
+2026-12,S08,Garden Row,6,Energy,account,-1143.92,2400.00,3543.92
+2026-12,S08,Garden Row,7,Marketing,account,1.57,3860.00,3858.43
+2026-12,S08,Garden Row,8,Freight,account,-114.60,1380.00,1494.60
+2026-12,S08,Garden Row,9,Other store costs,account,18.69,2930.00,2911.31
+2026-12,S08,Garden Row,99,Actual (AC),total,0.00,27610.00,19316.03
+2026-12,S09,Bridge Street,0,Budget (BU),total,27680.00,27680.00,25212.00
+2026-12,S09,Bridge Street,1,Net sales,account,285.40,161700.00,161985.40
+2026-12,S09,Bridge Street,2,Cost of goods,account,-156.72,83200.00,83356.72
+2026-12,S09,Bridge Street,3,Shrinkage,account,-18.32,1620.00,1638.32
+2026-12,S09,Bridge Street,4,Staff cost,account,-424.53,24880.00,25304.53
+2026-12,S09,Bridge Street,5,Rent,account,-577.50,13750.00,14327.50
+2026-12,S09,Bridge Street,6,Energy,account,-1259.95,2400.00,3659.95
+2026-12,S09,Bridge Street,7,Marketing,account,-93.68,3860.00,3953.68
+2026-12,S09,Bridge Street,8,Freight,account,-171.84,1380.00,1551.84
+2026-12,S09,Bridge Street,9,Other store costs,account,-50.86,2930.00,2980.86
+2026-12,S09,Bridge Street,99,Actual (AC),total,0.00,27680.00,25212.00
+2026-12,S10,Orchard Way,0,Budget (BU),total,27690.00,27690.00,24372.48
+2026-12,S10,Orchard Way,1,Net sales,account,-1209.30,161700.00,160490.70
+2026-12,S10,Orchard Way,2,Cost of goods,account,593.49,83190.00,82596.51
+2026-12,S10,Orchard Way,3,Shrinkage,account,-64.81,1620.00,1684.81
+2026-12,S10,Orchard Way,4,Staff cost,account,-875.46,24880.00,25755.46
+2026-12,S10,Orchard Way,5,Rent,account,-577.50,13750.00,14327.50
+2026-12,S10,Orchard Way,6,Energy,account,-1164.62,2400.00,3564.62
+2026-12,S10,Orchard Way,7,Marketing,account,34.75,3860.00,3825.25
+2026-12,S10,Orchard Way,8,Freight,account,-101.88,1380.00,1481.88
+2026-12,S10,Orchard Way,9,Other store costs,account,47.81,2930.00,2882.19
+2026-12,S10,Orchard Way,99,Actual (AC),total,0.00,27690.00,24372.48
+2026-12,S11,Theatre Square,0,Budget (BU),total,27440.00,27440.00,15725.53
+2026-12,S11,Theatre Square,1,Net sales,account,-18912.70,161700.00,142787.30
+2026-12,S11,Theatre Square,2,Cost of goods,account,9847.72,83440.00,73592.28
+2026-12,S11,Theatre Square,3,Shrinkage,account,-219.42,1620.00,1839.42
+2026-12,S11,Theatre Square,4,Staff cost,account,-472.87,24880.00,25352.87
+2026-12,S11,Theatre Square,5,Rent,account,-577.50,13750.00,14327.50
+2026-12,S11,Theatre Square,6,Energy,account,-1287.27,2400.00,3687.27
+2026-12,S11,Theatre Square,7,Marketing,account,-34.37,3860.00,3894.37
+2026-12,S11,Theatre Square,8,Freight,account,-95.52,1380.00,1475.52
+2026-12,S11,Theatre Square,9,Other store costs,account,37.46,2930.00,2892.54
+2026-12,S11,Theatre Square,99,Actual (AC),total,0.00,27440.00,15725.53
+2026-12,S12,Canal Side,0,Budget (BU),total,27540.00,27540.00,24469.13
+2026-12,S12,Canal Side,1,Net sales,account,-1002.50,161700.00,160697.50
+2026-12,S12,Canal Side,2,Cost of goods,account,693.75,83340.00,82646.25
+2026-12,S12,Canal Side,3,Shrinkage,account,-223.94,1620.00,1843.94
+2026-12,S12,Canal Side,4,Staff cost,account,-700.56,24880.00,25580.56
+2026-12,S12,Canal Side,5,Rent,account,-577.50,13750.00,14327.50
+2026-12,S12,Canal Side,6,Energy,account,-1241.15,2400.00,3641.15
+2026-12,S12,Canal Side,7,Marketing,account,89.83,3860.00,3770.17
+2026-12,S12,Canal Side,8,Freight,account,-152.76,1380.00,1532.76
+2026-12,S12,Canal Side,9,Other store costs,account,43.96,2930.00,2886.04
+2026-12,S12,Canal Side,99,Actual (AC),total,0.00,27540.00,24469.13
+2026-12,S13,Church Hill,0,Budget (BU),total,27890.00,27890.00,26768.45
+2026-12,S13,Church Hill,1,Net sales,account,2062.90,161700.00,163762.90
+2026-12,S13,Church Hill,2,Cost of goods,account,-1041.57,82990.00,84031.57
+2026-12,S13,Church Hill,3,Shrinkage,account,13.65,1620.00,1606.35
+2026-12,S13,Church Hill,4,Staff cost,account,-284.61,24880.00,25164.61
+2026-12,S13,Church Hill,5,Rent,account,-577.50,13750.00,14327.50
+2026-12,S13,Church Hill,6,Energy,account,-1293.51,2400.00,3693.51
+2026-12,S13,Church Hill,7,Marketing,account,111.84,3860.00,3748.16
+2026-12,S13,Church Hill,8,Freight,account,-114.60,1380.00,1494.60
+2026-12,S13,Church Hill,9,Other store costs,account,1.85,2930.00,2928.15
+2026-12,S13,Church Hill,99,Actual (AC),total,0.00,27890.00,26768.45
+2026-12,S14,Linden Avenue,0,Budget (BU),total,27560.00,27560.00,20925.44
+2026-12,S14,Linden Avenue,1,Net sales,account,-8382.10,161700.00,153317.90
+2026-12,S14,Linden Avenue,2,Cost of goods,account,4349.64,83320.00,78970.36
+2026-12,S14,Linden Avenue,3,Shrinkage,account,-77.35,1620.00,1697.35
+2026-12,S14,Linden Avenue,4,Staff cost,account,-630.60,24880.00,25510.60
+2026-12,S14,Linden Avenue,5,Rent,account,-577.50,13750.00,14327.50
+2026-12,S14,Linden Avenue,6,Energy,account,-1163.10,2400.00,3563.10
+2026-12,S14,Linden Avenue,7,Marketing,account,-46.32,3860.00,3906.32
+2026-12,S14,Linden Avenue,8,Freight,account,-133.68,1380.00,1513.68
+2026-12,S14,Linden Avenue,9,Other store costs,account,26.45,2930.00,2903.55
+2026-12,S14,Linden Avenue,99,Actual (AC),total,0.00,27560.00,20925.44
+2026-12,S15,South Gate,0,Budget (BU),total,27860.00,27860.00,22962.73
+2026-12,S15,South Gate,1,Net sales,account,-4011.30,161700.00,157688.70
+2026-12,S15,South Gate,2,Cost of goods,account,1973.31,83020.00,81046.69
+2026-12,S15,South Gate,3,Shrinkage,account,-201.10,1620.00,1821.10
+2026-12,S15,South Gate,4,Staff cost,account,-728.54,24880.00,25608.54
+2026-12,S15,South Gate,5,Rent,account,-577.50,13750.00,14327.50
+2026-12,S15,South Gate,6,Energy,account,-1213.35,2400.00,3613.35
+2026-12,S15,South Gate,7,Marketing,account,-8.55,3860.00,3868.55
+2026-12,S15,South Gate,8,Freight,account,-120.96,1380.00,1500.96
+2026-12,S15,South Gate,9,Other store costs,account,-9.28,2930.00,2939.28
+2026-12,S15,South Gate,99,Actual (AC),total,0.00,27860.00,22962.73
+2026-12,S16,Fountain Place,0,Budget (BU),total,27730.00,27730.00,20835.94
+2026-12,S16,Fountain Place,1,Net sales,account,-8437.20,161700.00,153262.80
+2026-12,S16,Fountain Place,2,Cost of goods,account,4385.20,83150.00,78764.80
+2026-12,S16,Fountain Place,3,Shrinkage,account,-195.29,1620.00,1815.29
+2026-12,S16,Fountain Place,4,Staff cost,account,-765.43,24880.00,25645.43
+2026-12,S16,Fountain Place,5,Rent,account,-577.50,13750.00,14327.50
+2026-12,S16,Fountain Place,6,Energy,account,-1123.74,2400.00,3523.74
+2026-12,S16,Fountain Place,7,Marketing,account,32.04,3860.00,3827.96
+2026-12,S16,Fountain Place,8,Freight,account,-159.12,1380.00,1539.12
+2026-12,S16,Fountain Place,9,Other store costs,account,-53.02,2930.00,2983.02
+2026-12,S16,Fountain Place,99,Actual (AC),total,0.00,27730.00,20835.94
+2026-12,S17,Tower Street,0,Budget (BU),total,27540.00,27540.00,23441.23
+2026-12,S17,Tower Street,1,Net sales,account,-3817.60,161700.00,157882.40
+2026-12,S17,Tower Street,2,Cost of goods,account,1989.23,83340.00,81350.77
+2026-12,S17,Tower Street,3,Shrinkage,account,297.19,1620.00,1322.81
+2026-12,S17,Tower Street,4,Staff cost,account,-685.29,24880.00,25565.29
+2026-12,S17,Tower Street,5,Rent,account,-577.50,13750.00,14327.50
+2026-12,S17,Tower Street,6,Energy,account,-1233.78,2400.00,3633.78
+2026-12,S17,Tower Street,7,Marketing,account,85.33,3860.00,3774.67
+2026-12,S17,Tower Street,8,Freight,account,-152.76,1380.00,1532.76
+2026-12,S17,Tower Street,9,Other store costs,account,-3.59,2930.00,2933.59
+2026-12,S17,Tower Street,99,Actual (AC),total,0.00,27540.00,23441.23
+2026-12,S18,Meadow Park,0,Budget (BU),total,27840.00,27840.00,17197.94
+2026-12,S18,Meadow Park,1,Net sales,account,-16501.20,161700.00,145198.80
+2026-12,S18,Meadow Park,2,Cost of goods,account,8624.98,83040.00,74415.02
+2026-12,S18,Meadow Park,3,Shrinkage,account,-185.98,1620.00,1805.98
+2026-12,S18,Meadow Park,4,Staff cost,account,-788.32,24880.00,25668.32
+2026-12,S18,Meadow Park,5,Rent,account,-577.50,13750.00,14327.50
+2026-12,S18,Meadow Park,6,Energy,account,-1145.19,2400.00,3545.19
+2026-12,S18,Meadow Park,7,Marketing,account,84.56,3860.00,3775.44
+2026-12,S18,Meadow Park,8,Freight,account,-159.12,1380.00,1539.12
+2026-12,S18,Meadow Park,9,Other store costs,account,5.71,2930.00,2924.29
+2026-12,S18,Meadow Park,99,Actual (AC),total,0.00,27840.00,17197.94
+2026-12,S19,Willow Corner,0,Budget (BU),total,13420.00,13420.00,12186.69
+2026-12,S19,Willow Corner,1,Net sales,account,-387.60,78400.00,78012.40
+2026-12,S19,Willow Corner,2,Cost of goods,account,244.40,40310.00,40065.60
+2026-12,S19,Willow Corner,3,Shrinkage,account,26.75,780.00,753.25
+2026-12,S19,Willow Corner,4,Staff cost,account,-211.62,12060.00,12271.62
+2026-12,S19,Willow Corner,5,Rent,account,-280.14,6670.00,6950.14
+2026-12,S19,Willow Corner,6,Energy,account,-588.81,1200.00,1788.81
+2026-12,S19,Willow Corner,7,Marketing,account,2.66,1870.00,1867.34
+2026-12,S19,Willow Corner,8,Freight,account,-29.60,670.00,699.60
+2026-12,S19,Willow Corner,9,Other store costs,account,-9.35,1420.00,1429.35
+2026-12,S19,Willow Corner,99,Actual (AC),total,0.00,13420.00,12186.69
+2026-12,S20,Post Lane,0,Budget (BU),total,13450.00,13450.00,15735.29
+2026-12,S20,Post Lane,1,Net sales,account,7599.00,78400.00,85999.00
+2026-12,S20,Post Lane,2,Cost of goods,account,-3826.85,40280.00,44106.85
+2026-12,S20,Post Lane,3,Shrinkage,account,21.71,780.00,758.29
+2026-12,S20,Post Lane,4,Staff cost,account,-549.34,12060.00,12609.34
+2026-12,S20,Post Lane,5,Rent,account,-280.14,6670.00,6950.14
+2026-12,S20,Post Lane,6,Energy,account,-608.30,1200.00,1808.30
+2026-12,S20,Post Lane,7,Marketing,account,-3.79,1870.00,1873.79
+2026-12,S20,Post Lane,8,Freight,account,-74.12,670.00,744.12
+2026-12,S20,Post Lane,9,Other store costs,account,7.12,1420.00,1412.88
+2026-12,S20,Post Lane,99,Actual (AC),total,0.00,13450.00,15735.29
+2026-12,S21,Spring Road,0,Budget (BU),total,13430.00,13430.00,11862.23
+2026-12,S21,Spring Road,1,Net sales,account,-122.50,78400.00,78277.50
+2026-12,S21,Spring Road,2,Cost of goods,account,37.14,40300.00,40262.86
+2026-12,S21,Spring Road,3,Shrinkage,account,-14.19,780.00,794.19
+2026-12,S21,Spring Road,4,Staff cost,account,-451.39,12060.00,12511.39
+2026-12,S21,Spring Road,5,Rent,account,-280.14,6670.00,6950.14
+2026-12,S21,Spring Road,6,Energy,account,-616.15,1200.00,1816.15
+2026-12,S21,Spring Road,7,Marketing,account,-11.98,1870.00,1881.98
+2026-12,S21,Spring Road,8,Freight,account,-99.56,670.00,769.56
+2026-12,S21,Spring Road,9,Other store costs,account,-9.00,1420.00,1429.00
+2026-12,S21,Spring Road,99,Actual (AC),total,0.00,13430.00,11862.23
+2026-12,S22,Bell Yard,0,Budget (BU),total,13350.00,13350.00,10427.12
+2026-12,S22,Bell Yard,1,Net sales,account,-3447.50,78400.00,74952.50
+2026-12,S22,Bell Yard,2,Cost of goods,account,1723.32,40380.00,38656.68
+2026-12,S22,Bell Yard,3,Shrinkage,account,-68.58,780.00,848.58
+2026-12,S22,Bell Yard,4,Staff cost,account,-113.68,12060.00,12173.68
+2026-12,S22,Bell Yard,5,Rent,account,-280.14,6670.00,6950.14
+2026-12,S22,Bell Yard,6,Energy,account,-623.34,1200.00,1823.34
+2026-12,S22,Bell Yard,7,Marketing,account,-34.55,1870.00,1904.55
+2026-12,S22,Bell Yard,8,Freight,account,-86.84,670.00,756.84
+2026-12,S22,Bell Yard,9,Other store costs,account,8.43,1420.00,1411.57
+2026-12,S22,Bell Yard,99,Actual (AC),total,0.00,13350.00,10427.12
+2026-12,S23,Quarry Street,0,Budget (BU),total,13550.00,13550.00,13019.19
+2026-12,S23,Quarry Street,1,Net sales,account,10408.50,78400.00,88808.50
+2026-12,S23,Quarry Street,2,Cost of goods,account,-9387.92,40180.00,49567.92
+2026-12,S23,Quarry Street,3,Shrinkage,account,-39.34,780.00,819.34
+2026-12,S23,Quarry Street,4,Staff cost,account,-560.78,12060.00,12620.78
+2026-12,S23,Quarry Street,5,Rent,account,-280.14,6670.00,6950.14
+2026-12,S23,Quarry Street,6,Energy,account,-590.71,1200.00,1790.71
+2026-12,S23,Quarry Street,7,Marketing,account,-1.38,1870.00,1871.38
+2026-12,S23,Quarry Street,8,Freight,account,-80.48,670.00,750.48
+2026-12,S23,Quarry Street,9,Other store costs,account,1.44,1420.00,1418.56
+2026-12,S23,Quarry Street,99,Actual (AC),total,0.00,13550.00,13019.19
+2026-12,S24,Lake View,0,Budget (BU),total,13510.00,13510.00,12354.83
+2026-12,S24,Lake View,1,Net sales,account,204.00,78400.00,78604.00
+2026-12,S24,Lake View,2,Cost of goods,account,-103.77,40220.00,40323.77
+2026-12,S24,Lake View,3,Shrinkage,account,17.63,780.00,762.37
+2026-12,S24,Lake View,4,Staff cost,account,-319.74,12060.00,12379.74
+2026-12,S24,Lake View,5,Rent,account,-280.14,6670.00,6950.14
+2026-12,S24,Lake View,6,Energy,account,-597.12,1200.00,1797.12
+2026-12,S24,Lake View,7,Marketing,account,-11.57,1870.00,1881.57
+2026-12,S24,Lake View,8,Freight,account,-55.04,670.00,725.04
+2026-12,S24,Lake View,9,Other store costs,account,-9.42,1420.00,1429.42
+2026-12,S24,Lake View,99,Actual (AC),total,0.00,13510.00,12354.83
+2026-12,WEB,Webshop,0,Budget (BU),total,85940.00,85940.00,79715.11
+2026-12,WEB,Webshop,1,Net sales,account,-357.60,490000.00,489642.40
+2026-12,WEB,Webshop,2,Cost of goods,account,121.53,251700.00,251578.47
+2026-12,WEB,Webshop,3,Shrinkage,account,138.74,2940.00,2801.26
+2026-12,WEB,Webshop,4,Staff cost,account,-884.62,37470.00,38354.62
+2026-12,WEB,Webshop,5,Rent,account,0.00,0.00,0.00
+2026-12,WEB,Webshop,6,Energy,account,0.00,0.00,0.00
+2026-12,WEB,Webshop,7,Marketing,account,-467.94,48750.00,49217.94
+2026-12,WEB,Webshop,8,Freight,account,-4668.92,53700.00,58368.92
+2026-12,WEB,Webshop,9,Other store costs,account,-106.08,9500.00,9606.08
+2026-12,WEB,Webshop,99,Actual (AC),total,0.00,85940.00,79715.11

@@ -1,0 +1,31 @@
+2026-10-WEB  agent right      approved  final right      
+2026-10-S06  agent right      approved  final right      
+2026-10-S04  agent right      amended   final right      
+2026-10-ALL  agent right      approved  final right      
+2026-10-S19  agent right      approved  final right      
+2026-10-S12  agent right      approved  final right      
+2026-10-S18  agent right      approved  final right      
+2026-10-S13  agent right      approved  final right      
+2026-10-S02  agent right      approved  final right      
+2026-10-S16  agent right      approved  final right      
+2026-11-ALL  agent right      approved  final right      
+2026-11-S07  agent right      approved  final right      
+2026-11-S06  agent right      approved  final right      
+2026-11-S15  agent right      approved  final right      
+2026-11-S11  agent right      approved  final right      
+2026-11-WEB  agent right      approved  final right      
+2026-11-S05  agent right      approved  final right      
+2026-11-S03  agent right      approved  final right      
+2026-11-S02  agent right      approved  final right      
+2026-11-S14  agent right      approved  final right      
+2026-12-S23  agent right      approved  final right      
+2026-12-ALL  agent right      approved  final right      
+2026-12-S20  agent right      approved  final right      
+2026-12-S08  agent incomplete approved  final incomplete not named: competitor_opening
+2026-12-S03  agent right      approved  final right      
+2026-12-S02  agent right      approved  final right      
+2026-12-S11  agent right      approved  final right      
+2026-12-S18  agent right      approved  final right      
+2026-12-WEB  agent right      approved  final right      
+2026-12-S05  agent right      approved  final right      
+agent right 29 of 30, final right 29 of 30

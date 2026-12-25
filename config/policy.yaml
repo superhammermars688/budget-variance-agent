@@ -1,0 +1,52 @@
+# The rules a person sets and the program applies. A change here is a change of the controls:
+# it is made by the configurer, never by the approver, and it is logged.
+
+# Which variances are examined, in two steps. In each step both limits must be passed.
+# A case is one unit in one month, or all stores together in one month.
+selection:
+  all_stores:                  # first: the 24 stores together, for causes that touch every store
+    share_of_budget: 0.02      # lower than for one store, because chance evens out over 24 stores
+    amount_eur: 10000
+  one_unit:                    # then: one store or the webshop, without the part all stores share
+    share_of_budget: 0.05      # lower end of the 5-10% named by Chen et al. (2026)
+    amount_eur: 2000
+  shared_part: median          # of the 24 stores' variances in per cent of their budgets
+  year_to_date_factor: 3       # also examined: the year to date passes the share and 3 x the amount
+
+# Which way an explanation goes after the program has checked it.
+routes:
+  automatic:                   # all conditions must hold
+    enabled: false             # opened only after the test, see `opening`
+    max_times_amount: 1.5
+    min_explained_share: 0.90
+    min_systems_cited: 2       # evidence from two different systems
+    passed_first_check: true
+  close_review:                # one condition is enough
+    explained_share_below: 0.80
+    times_amount_above: 3
+    failed_checks: 2
+    cause_unknown: true
+    evidence_conflict: true
+  # everything else goes to normal approval; causes marked `correction` never pass automatically
+
+opening:                       # what must be true before the automatic route may be enabled
+  wrong_among_eligible: 0      # in the test set, no wrong explanation that would have passed
+  decision_logged: true
+
+sampling:                      # later review of what passed automatically
+  full_review_months: 3
+  share: 0.20
+  minimum: 3
+  on_error: close_and_review_month
+
+approval:
+  decisions: [approve, amend, return]
+  reason_required: [amend, return]
+  bulk_approval: false
+
+roles:
+  configurer: {may: [change_policy, change_causes, change_prompt]}
+  approver: {may: [approve, amend, return, review_sample]}
+  program: {may: [write_log, write_report]}
+  separated: [[configurer, approver]]
+  disclosure: In the demonstration one person holds both roles. In a company they must be two people.

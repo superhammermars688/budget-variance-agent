@@ -1,0 +1,133 @@
+month,case_id,unit_name,account_label,kind,reason,effect_eur
+2026-10,2026-10-ALL,All 24 stores,Cost of goods,cause,Products out of stock,94158.43
+2026-10,2026-10-ALL,All 24 stores,Cost of goods,open,"Not explained, worse than budget",19212.62
+2026-10,2026-10-S04,River Park,Cost of goods,open,"Not explained, better than budget",-16142.41
+2026-10,2026-10-S12,Canal Side,Cost of goods,cause,"Price promotion larger, smaller or moved",-9266.05
+2026-10,2026-10-S12,Canal Side,Cost of goods,open,"Not explained, better than budget",-600.68
+2026-10,2026-10-S16,Fountain Place,Cost of goods,cause,A competitor opened nearby,4139.81
+2026-10,2026-10-S16,Fountain Place,Cost of goods,open,"Not explained, worse than budget",70.78
+2026-10,2026-10-S18,Meadow Park,Cost of goods,cause,Product mix changed,8633.96
+2026-10,2026-10-S18,Meadow Park,Cost of goods,open,"Not explained, better than budget",-76.05
+2026-10,2026-10-WEB,Webshop,Cost of goods,cause,More returns,21275.82
+2026-10,2026-10-WEB,Webshop,Cost of goods,open,"Not explained, worse than budget",162.88
+2026-10,2026-10-ALL,All 24 stores,Energy,cause,Energy price change,-17358.35
+2026-10,2026-10-ALL,All 24 stores,Energy,open,"Not explained, worse than budget",5.86
+2026-10,2026-10-S13,Church Hill,Energy,cause,Weather or faulty equipment,-3373.49
+2026-10,2026-10-S13,Church Hill,Energy,open,"Not explained, worse than budget",-9.01
+2026-10,,All 24 stores,Freight,not examined,"Below the limits, not examined",-3430.20
+2026-10,2026-10-WEB,Webshop,Freight,cause,Carrier price increase,-4692.48
+2026-10,2026-10-WEB,Webshop,Freight,cause,More returns,-3750.60
+2026-10,2026-10-WEB,Webshop,Freight,open,"Not explained, worse than budget",-189.80
+2026-10,,All 24 stores,Marketing,not examined,"Below the limits, not examined",137.53
+2026-10,,Webshop,Marketing,not examined,"Below the limits, not examined",-447.33
+2026-10,2026-10-S02,Station Square,Marketing,cause,Booked in the wrong month,3064.54
+2026-10,2026-10-S02,Station Square,Marketing,open,"Not explained, better than budget",2.02
+2026-10,2026-10-ALL,All 24 stores,Net sales,cause,Products out of stock,-186252.61
+2026-10,2026-10-ALL,All 24 stores,Net sales,open,"Not explained, worse than budget",-36019.58
+2026-10,2026-10-S04,River Park,Net sales,open,"Not explained, better than budget",30815.98
+2026-10,2026-10-S12,Canal Side,Net sales,cause,"Price promotion larger, smaller or moved",9381.61
+2026-10,2026-10-S12,Canal Side,Net sales,open,"Not explained, better than budget",1006.56
+2026-10,2026-10-S16,Fountain Place,Net sales,cause,A competitor opened nearby,-7944.99
+2026-10,2026-10-S16,Fountain Place,Net sales,open,"Not explained, worse than budget",-174.54
+2026-10,2026-10-S18,Meadow Park,Net sales,cause,Product mix changed,-14593.54
+2026-10,2026-10-S18,Meadow Park,Net sales,open,"Not explained, better than budget",153.31
+2026-10,2026-10-WEB,Webshop,Net sales,cause,More returns,-44097.40
+2026-10,2026-10-WEB,Webshop,Net sales,open,"Not explained, worse than budget",-521.00
+2026-10,,All 24 stores,Other store costs,not examined,"Below the limits, not examined",89.49
+2026-10,,Webshop,Other store costs,not examined,"Below the limits, not examined",106.21
+2026-10,,All 24 stores,Shrinkage,not examined,"Below the limits, not examined",-1509.23
+2026-10,,Webshop,Shrinkage,not examined,"Below the limits, not examined",395.40
+2026-10,2026-10-S19,Willow Corner,Shrinkage,cause,Damage or stock-count loss,-5338.92
+2026-10,2026-10-S19,Willow Corner,Shrinkage,open,"Not explained, better than budget",0.22
+2026-10,,Webshop,Staff cost,not examined,"Below the limits, not examined",-1759.97
+2026-10,2026-10-ALL,All 24 stores,Staff cost,cause,General pay rise,-21485.73
+2026-10,2026-10-ALL,All 24 stores,Staff cost,open,"Not explained, worse than budget",-467.37
+2026-10,2026-10-S06,Castle Road,Staff cost,cause,Error in the budget,-8991.91
+2026-10,2026-10-S06,Castle Road,Staff cost,open,"Not explained, better than budget",394.87
+2026-11,,Webshop,Cost of goods,not examined,"Below the limits, not examined",946.12
+2026-11,2026-11-ALL,All 24 stores,Cost of goods,cause,"Price promotion larger, smaller or moved",352165.69
+2026-11,2026-11-ALL,All 24 stores,Cost of goods,open,"Not explained, better than budget",-1021.57
+2026-11,2026-11-S07,Mill Lane,Cost of goods,cause,Products out of stock,19956.67
+2026-11,2026-11-S07,Mill Lane,Cost of goods,open,"Not explained, better than budget",-1941.63
+2026-11,2026-11-S11,Theatre Square,Cost of goods,cause,Product mix changed,-7665.88
+2026-11,2026-11-S11,Theatre Square,Cost of goods,open,"Not explained, better than budget",-760.67
+2026-11,2026-11-ALL,All 24 stores,Energy,cause,Energy price change,-18300.64
+2026-11,2026-11-ALL,All 24 stores,Energy,open,"Not explained, better than budget",379.89
+2026-11,2026-11-S05,Old Market,Energy,cause,Weather or faulty equipment,-3129.33
+2026-11,2026-11-S05,Old Market,Energy,open,"Not explained, worse than budget",-87.20
+2026-11,,All 24 stores,Freight,not examined,"Below the limits, not examined",-3175.80
+2026-11,2026-11-WEB,Webshop,Freight,cause,Carrier price increase,-5090.80
+2026-11,2026-11-WEB,Webshop,Freight,open,"Not explained, better than budget",587.00
+2026-11,,All 24 stores,Marketing,not examined,"Below the limits, not examined",-351.62
+2026-11,,Webshop,Marketing,not examined,"Below the limits, not examined",-326.58
+2026-11,2026-11-S02,Station Square,Marketing,cause,Booked in the wrong month,-3017.00
+2026-11,2026-11-S02,Station Square,Marketing,open,"Not explained, better than budget",8.91
+2026-11,2026-11-S03,North Gate,Marketing,cause,Booked on the wrong account,3061.90
+2026-11,2026-11-S03,North Gate,Marketing,open,"Not explained, worse than budget",31.70
+2026-11,,Webshop,Net sales,not examined,"Below the limits, not examined",-1320.24
+2026-11,2026-11-ALL,All 24 stores,Net sales,cause,"Price promotion larger, smaller or moved",-366953.47
+2026-11,2026-11-ALL,All 24 stores,Net sales,open,"Not explained, better than budget",5832.01
+2026-11,2026-11-S07,Mill Lane,Net sales,cause,Products out of stock,-38180.63
+2026-11,2026-11-S07,Mill Lane,Net sales,open,"Not explained, better than budget",3572.25
+2026-11,2026-11-S11,Theatre Square,Net sales,cause,Product mix changed,12118.77
+2026-11,2026-11-S11,Theatre Square,Net sales,open,"Not explained, better than budget",2422.85
+2026-11,2026-11-S14,Linden Avenue,Net sales,cause,A competitor opened nearby,-6778.52
+2026-11,2026-11-S14,Linden Avenue,Net sales,open,"Not explained, worse than budget",-1162.16
+2026-11,,All 24 stores,Other store costs,not examined,"Below the limits, not examined",-86.55
+2026-11,,Webshop,Other store costs,not examined,"Below the limits, not examined",-326.45
+2026-11,2026-11-S03,North Gate,Other store costs,cause,Booked on the wrong account,-3013.95
+2026-11,2026-11-S03,North Gate,Other store costs,open,"Not explained, worse than budget",-76.27
+2026-11,2026-11-ALL,All 24 stores,Rent,cause,Rent raised by the index clause,-15750.00
+2026-11,,All 24 stores,Shrinkage,not examined,"Below the limits, not examined",1005.95
+2026-11,,Webshop,Shrinkage,not examined,"Below the limits, not examined",-223.77
+2026-11,2026-11-S15,South Gate,Shrinkage,cause,Damage or stock-count loss,-4023.25
+2026-11,2026-11-S15,South Gate,Shrinkage,open,"Not explained, worse than budget",-0.29
+2026-11,,Webshop,Staff cost,not examined,"Below the limits, not examined",-1296.20
+2026-11,2026-11-ALL,All 24 stores,Staff cost,cause,General pay rise,-20338.86
+2026-11,2026-11-ALL,All 24 stores,Staff cost,open,"Not explained, better than budget",1434.69
+2026-11,2026-11-S06,Castle Road,Staff cost,cause,Overtime or more hours than planned,-4985.49
+2026-11,2026-11-S06,Castle Road,Staff cost,open,"Not explained, worse than budget",-683.45
+2026-12,,All 24 stores,Cost of goods,not examined,"Below the limits, not examined",18385.99
+2026-12,,Webshop,Cost of goods,not examined,"Below the limits, not examined",121.53
+2026-12,2026-12-S02,Station Square,Cost of goods,cause,Store closed or shorter hours,26195.52
+2026-12,2026-12-S02,Station Square,Cost of goods,open,"Not explained, better than budget",-2650.52
+2026-12,2026-12-S08,Garden Row,Cost of goods,open,"Not explained, worse than budget",6109.20
+2026-12,2026-12-S11,Theatre Square,Cost of goods,cause,Works in front of the store,9660.03
+2026-12,2026-12-S11,Theatre Square,Cost of goods,open,"Not explained, better than budget",-410.71
+2026-12,2026-12-S18,Meadow Park,Cost of goods,cause,More returns,8095.71
+2026-12,2026-12-S18,Meadow Park,Cost of goods,open,"Not explained, better than budget",-66.26
+2026-12,2026-12-S20,Post Lane,Cost of goods,open,"Not explained, better than budget",-4115.72
+2026-12,2026-12-S23,Quarry Street,Cost of goods,cause,"Price promotion larger, smaller or moved",-8682.14
+2026-12,2026-12-S23,Quarry Street,Cost of goods,open,"Not explained, better than budget",-993.94
+2026-12,2026-12-ALL,All 24 stores,Energy,cause,Energy price change,-19109.49
+2026-12,2026-12-ALL,All 24 stores,Energy,cause,Weather or faulty equipment,-13930.00
+2026-12,2026-12-ALL,All 24 stores,Energy,open,"Not explained, worse than budget",-153.10
+2026-12,,All 24 stores,Freight,not examined,"Below the limits, not examined",-3398.40
+2026-12,2026-12-WEB,Webshop,Freight,cause,Carrier price increase,-5134.32
+2026-12,2026-12-WEB,Webshop,Freight,open,"Not explained, better than budget",465.40
+2026-12,,All 24 stores,Marketing,not examined,"Below the limits, not examined",576.96
+2026-12,,Webshop,Marketing,not examined,"Below the limits, not examined",-467.94
+2026-12,2026-12-S05,Old Market,Marketing,cause,"Advertising campaign added, cancelled or moved",-2947.00
+2026-12,2026-12-S05,Old Market,Marketing,open,"Not explained, worse than budget",-83.61
+2026-12,,All 24 stores,Net sales,not examined,"Below the limits, not examined",-34850.20
+2026-12,,Webshop,Net sales,not examined,"Below the limits, not examined",-357.60
+2026-12,2026-12-S02,Station Square,Net sales,cause,Store closed or shorter hours,-50857.12
+2026-12,2026-12-S02,Station Square,Net sales,open,"Not explained, better than budget",5035.64
+2026-12,2026-12-S08,Garden Row,Net sales,open,"Not explained, worse than budget",-11727.90
+2026-12,2026-12-S11,Theatre Square,Net sales,cause,Works in front of the store,-18530.71
+2026-12,2026-12-S11,Theatre Square,Net sales,open,"Not explained, better than budget",723.91
+2026-12,2026-12-S18,Meadow Park,Net sales,cause,More returns,-15529.72
+2026-12,2026-12-S18,Meadow Park,Net sales,open,"Not explained, better than budget",134.42
+2026-12,2026-12-S20,Post Lane,Net sales,open,"Not explained, better than budget",8135.19
+2026-12,2026-12-S23,Quarry Street,Net sales,cause,"Price promotion larger, smaller or moved",9072.15
+2026-12,2026-12-S23,Quarry Street,Net sales,open,"Not explained, better than budget",1872.54
+2026-12,,All 24 stores,Other store costs,not examined,"Below the limits, not examined",-281.19
+2026-12,,Webshop,Other store costs,not examined,"Below the limits, not examined",-106.08
+2026-12,2026-12-ALL,All 24 stores,Rent,cause,Rent raised by the index clause,-15750.00
+2026-12,,All 24 stores,Shrinkage,not examined,"Below the limits, not examined",-200.23
+2026-12,,Webshop,Shrinkage,not examined,"Below the limits, not examined",138.74
+2026-12,,Webshop,Staff cost,not examined,"Below the limits, not examined",-884.62
+2026-12,2026-12-ALL,All 24 stores,Staff cost,cause,General pay rise,-20323.31
+2026-12,2026-12-ALL,All 24 stores,Staff cost,open,"Not explained, worse than budget",-526.50
+2026-12,2026-12-S03,North Gate,Staff cost,cause,Agency staff for absent employees,-4791.60
+2026-12,2026-12-S03,North Gate,Staff cost,open,"Not explained, better than budget",1192.19

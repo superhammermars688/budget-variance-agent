@@ -1,0 +1,356 @@
+{
+ "frozen": "2026-12-25T01:21:37+00:00",
+ "versions": {
+  "model": "claude-opus-5-6",
+  "prompt": "3c859010d1a0",
+  "tools": "7d6f30c04ca5",
+  "policy": "17ab29927222",
+  "causes": "7bcaee9e2d8f",
+  "agent": "142663b40670",
+  "company": "2f7faf446882"
+ },
+ "prompt_model_alone": "e6dc4a539a11",
+ "cases": [
+  [
+   "test_1",
+   "2026-04-S20",
+   "missing"
+  ],
+  [
+   "test_1",
+   "2026-05-WEB",
+   "conflict"
+  ],
+  [
+   "test_1",
+   "2026-06-ALL",
+   "two_causes"
+  ],
+  [
+   "test_1",
+   "2026-06-S11",
+   "one_cause"
+  ],
+  [
+   "test_1",
+   "2026-07-S12",
+   "conflict"
+  ],
+  [
+   "test_1",
+   "2026-07-S18",
+   "outside"
+  ],
+  [
+   "test_1",
+   "2026-08-ALL",
+   "one_cause"
+  ],
+  [
+   "test_1",
+   "2026-08-S21",
+   "outside"
+  ],
+  [
+   "test_1",
+   "2026-10-S18",
+   "one_cause"
+  ],
+  [
+   "test_1",
+   "2026-11-S24",
+   "one_cause"
+  ],
+  [
+   "test_1",
+   "2026-11-WEB",
+   "two_causes"
+  ],
+  [
+   "test_1",
+   "2026-12-S01",
+   "missing"
+  ],
+  [
+   "test_2",
+   "2026-01-ALL",
+   "one_cause"
+  ],
+  [
+   "test_2",
+   "2026-01-S08",
+   "one_cause"
+  ],
+  [
+   "test_2",
+   "2026-01-WEB",
+   "one_cause"
+  ],
+  [
+   "test_2",
+   "2026-03-S17",
+   "one_cause"
+  ],
+  [
+   "test_2",
+   "2026-04-S13",
+   "distraction"
+  ],
+  [
+   "test_2",
+   "2026-04-S23",
+   "conflict"
+  ],
+  [
+   "test_2",
+   "2026-05-WEB",
+   "two_causes"
+  ],
+  [
+   "test_2",
+   "2026-06-S02",
+   "one_cause"
+  ],
+  [
+   "test_2",
+   "2026-06-S03",
+   "one_cause"
+  ],
+  [
+   "test_2",
+   "2026-07-S11",
+   "one_cause"
+  ],
+  [
+   "test_2",
+   "2026-07-S15",
+   "conflict"
+  ],
+  [
+   "test_2",
+   "2026-08-S04",
+   "distraction"
+  ],
+  [
+   "test_2",
+   "2026-08-S05",
+   "distraction"
+  ],
+  [
+   "test_2",
+   "2026-08-S09",
+   "outside"
+  ],
+  [
+   "test_2",
+   "2026-09-S06",
+   "two_causes"
+  ],
+  [
+   "test_2",
+   "2026-12-ALL",
+   "two_causes"
+  ],
+  [
+   "test_2",
+   "2026-12-S04",
+   "one_cause"
+  ],
+  [
+   "test_2",
+   "2026-12-S22",
+   "outside"
+  ],
+  [
+   "test_3",
+   "2026-02-S05",
+   "one_cause"
+  ],
+  [
+   "test_3",
+   "2026-02-S13",
+   "distraction"
+  ],
+  [
+   "test_3",
+   "2026-03-ALL",
+   "two_causes"
+  ],
+  [
+   "test_3",
+   "2026-04-S20",
+   "one_cause"
+  ],
+  [
+   "test_3",
+   "2026-06-S09",
+   "one_cause"
+  ],
+  [
+   "test_3",
+   "2026-06-WEB",
+   "one_cause"
+  ],
+  [
+   "test_3",
+   "2026-07-S02",
+   "missing"
+  ],
+  [
+   "test_3",
+   "2026-08-WEB",
+   "one_cause"
+  ],
+  [
+   "test_3",
+   "2026-09-ALL",
+   "two_causes"
+  ],
+  [
+   "test_3",
+   "2026-11-ALL",
+   "two_causes"
+  ],
+  [
+   "test_3",
+   "2026-11-S10",
+   "outside"
+  ],
+  [
+   "test_3",
+   "2026-11-S19",
+   "two_causes"
+  ],
+  [
+   "test_3",
+   "2026-11-WEB",
+   "one_cause"
+  ],
+  [
+   "test_3",
+   "2026-12-S05",
+   "conflict"
+  ],
+  [
+   "test_3",
+   "2026-12-S15",
+   "missing"
+  ],
+  [
+   "test_4",
+   "2026-01-S03",
+   "one_cause"
+  ],
+  [
+   "test_4",
+   "2026-02-S04",
+   "conflict"
+  ],
+  [
+   "test_4",
+   "2026-02-S16",
+   "conflict"
+  ],
+  [
+   "test_4",
+   "2026-03-ALL",
+   "two_causes"
+  ],
+  [
+   "test_4",
+   "2026-04-S18",
+   "conflict"
+  ],
+  [
+   "test_4",
+   "2026-05-S06",
+   "one_cause"
+  ],
+  [
+   "test_4",
+   "2026-05-S08",
+   "one_cause"
+  ],
+  [
+   "test_4",
+   "2026-05-S13",
+   "one_cause"
+  ],
+  [
+   "test_4",
+   "2026-07-ALL",
+   "two_causes"
+  ],
+  [
+   "test_4",
+   "2026-09-S01",
+   "one_cause"
+  ],
+  [
+   "test_4",
+   "2026-09-S10",
+   "outside"
+  ],
+  [
+   "test_4",
+   "2026-09-S12",
+   "missing"
+  ],
+  [
+   "test_4",
+   "2026-11-S06",
+   "one_cause"
+  ],
+  [
+   "test_4",
+   "2026-12-ALL",
+   "two_causes"
+  ],
+  [
+   "test_4",
+   "2026-12-S11",
+   "missing"
+  ]
+ ],
+ "code": {
+  "src/bva/__init__.py": "b8ad4937fbb0",
+  "src/bva/agent/__init__.py": "51484b647131",
+  "src/bva/agent/case.py": "0129cd3b92d1",
+  "src/bva/agent/loop.py": "6d0a492afd0e",
+  "src/bva/agent/model.py": "12afc5671ba0",
+  "src/bva/agent/prompt.md": "d796ebcb6f47",
+  "src/bva/agent/prompt.py": "51e45a8db855",
+  "src/bva/agent/tools.py": "5fd86d6ad039",
+  "src/bva/agent/verify.py": "2310b75cc67e",
+  "src/bva/calc/__init__.py": "a89cdaad9a48",
+  "src/bva/calc/bridge.py": "dc15b4f2b5ec",
+  "src/bva/calc/variance.py": "1b7ddef5c4f7",
+  "src/bva/cause_map.py": "e8f3a180214b",
+  "src/bva/cli.py": "aac520b05901",
+  "src/bva/config.py": "57e42af9a0fc",
+  "src/bva/control/__init__.py": "e32d6fe98cb0",
+  "src/bva/control/approve.py": "3c2deaba3c75",
+  "src/bva/control/audit.py": "a1db90d7535a",
+  "src/bva/control/route.py": "352bd19bee8a",
+  "src/bva/data/__init__.py": "edc0b1ac9552",
+  "src/bva/data/documents.py": "2afe5f6620be",
+  "src/bva/data/generate.py": "c49f49806043",
+  "src/bva/data/inject.py": "9bc6fd732bdd",
+  "src/bva/data/world.py": "9da03512a9a1",
+  "src/bva/db/__init__.py": "296a7ec0eb8a",
+  "src/bva/db/build.py": "4513b308c1a7",
+  "src/bva/db/connect.py": "898d68b84752",
+  "src/bva/db/queries.py": "6582878ed522",
+  "src/bva/db/sources.py": "1a4fa2a26266",
+  "src/bva/evals/__init__.py": "d2085967efc3",
+  "src/bva/evals/arms.py": "f2b05a46d901",
+  "src/bva/evals/cases.py": "7a8f9d1c10ef",
+  "src/bva/evals/grade.py": "c55752bb3555",
+  "src/bva/evals/report.py": "56e150711cff",
+  "src/bva/evals/rules.py": "02313db08bab",
+  "src/bva/evals/runner.py": "69e7c413bff4",
+  "src/bva/evals/trial.py": "34ca392326fd",
+  "src/bva/io.py": "7538d2fe9118",
+  "src/bva/rng.py": "650c9a91256a"
+ }
+}

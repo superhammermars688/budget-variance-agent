@@ -1,0 +1,250 @@
+# The cause map: the only reasons the agent may give for a variance.
+#
+# One layer: a business cause points straight to the accounts it moves. "Fewer customers" is not a
+# cause here, because it is what the figures show, not why it happened.
+#
+# effects     account, direction of the actual against the budget (up, down or either) and the
+#             units concerned (any, store or webshop). Costs are positive amounts: up = more cost.
+# proof       evidence that names the cause. At least one piece is needed.
+# support     evidence whose figures must fit the cause. It lives in another system than the proof.
+# tell_apart  the check that separates the cause from the ones it is easily confused with.
+# correction  true when the books or the budget must be corrected. A person always decides.
+
+causes:
+  - id: C01
+    key: store_closure
+    label: Store closed or shorter hours
+    effects:
+      - {account: net_sales, direction: down, units: store}
+      - {account: cost_of_goods, direction: down, units: store}
+    proof: [opening_calendar]
+    support: [roster_hours]
+    similar: [street_works, competitor_opening]
+    tell_apart: Sales are missing on the closed days only. Employees are paid as usual, so staff cost does not fall.
+
+  - id: C02
+    key: street_works
+    label: Works in front of the store
+    effects:
+      - {account: net_sales, direction: down, units: store}
+      - {account: cost_of_goods, direction: down, units: store}
+    proof: [store_note]
+    support: [sales_detail]
+    similar: [competitor_opening, stock_out]
+    tell_apart: Fewer receipts in all product groups between two dates; sales come back when the works end.
+
+  - id: C03
+    key: competitor_opening
+    label: A competitor opened nearby
+    effects:
+      - {account: net_sales, direction: down, units: store}
+      - {account: cost_of_goods, direction: down, units: store}
+    proof: [store_note]
+    support: [sales_detail]
+    similar: [street_works, promotion_change]
+    tell_apart: Fewer receipts from the opening date on, without a return in the following weeks.
+
+  - id: C04
+    key: stock_out
+    label: Products out of stock
+    effects:
+      - {account: net_sales, direction: down, units: any}
+      - {account: cost_of_goods, direction: down, units: any}
+    proof: [stock_record]
+    support: [sales_detail]
+    similar: [street_works, product_mix]
+    tell_apart: Only the products without stock lose sales; the others are normal.
+
+  - id: C05
+    key: promotion_change
+    label: Price promotion larger, smaller or moved
+    effects:
+      - {account: net_sales, direction: either, units: any}
+      - {account: cost_of_goods, direction: either, units: any}
+      - {account: staff, direction: either, units: any}
+    proof: [promotion_plan]
+    support: [sales_detail]
+    similar: [campaign_change, calendar_shift, product_mix]
+    tell_apart: The average price and the quantity change in opposite directions on the promotion days.
+
+  - id: C06
+    key: product_mix
+    label: Product mix changed
+    effects:
+      - {account: net_sales, direction: either, units: any}
+      - {account: cost_of_goods, direction: either, units: any}
+    proof: [sales_detail]
+    support: [budget_workpaper]
+    similar: [promotion_change, supplier_price]
+    tell_apart: Prices per product are as planned; the shares of the product groups are not.
+
+  - id: C07
+    key: calendar_shift
+    label: Season or holiday in another month than planned
+    effects:
+      - {account: net_sales, direction: either, units: any}
+      - {account: cost_of_goods, direction: either, units: any}
+      - {account: staff, direction: either, units: any}
+    proof: [holiday_calendar]
+    support: [prior_year_sales]
+    similar: [promotion_change]
+    tell_apart: The neighbouring month moves the other way, in all stores.
+
+  - id: C08
+    key: returns_rise
+    label: More returns
+    effects:
+      - {account: net_sales, direction: down, units: any}
+      - {account: cost_of_goods, direction: down, units: any}
+      - {account: freight, direction: up, units: any}
+    proof: [return_record]
+    support: [sales_detail]
+    similar: [web_share, product_mix]
+    tell_apart: Gross sales are as planned; credit notes are higher.
+
+  - id: C09
+    key: supplier_price
+    label: Supplier price increase
+    effects:
+      - {account: cost_of_goods, direction: up, units: any}
+    proof: [supplier_letter]
+    support: [delivery_record]
+    similar: [product_mix, wrong_month]
+    tell_apart: The purchase price per piece rises from the date in the letter; quantities are normal.
+
+  - id: C10
+    key: stock_loss
+    label: Damage or stock-count loss
+    effects:
+      - {account: shrinkage, direction: up, units: any}
+    proof: [stock_count]
+    support: [ledger_entry, store_note]
+    similar: [wrong_account]
+    tell_apart: The counted quantity is below the book quantity.
+
+  - id: C11
+    key: carrier_price
+    label: Carrier price increase
+    effects:
+      - {account: freight, direction: up, units: any}
+    proof: [carrier_notice]
+    support: [shipment_record]
+    similar: [web_share, returns_rise]
+    tell_apart: Cost per parcel rises; the number of parcels is as planned.
+
+  - id: C12
+    key: web_share
+    label: Customers move from the stores to the webshop
+    effects:
+      - {account: net_sales, direction: down, units: store}
+      - {account: cost_of_goods, direction: down, units: store}
+      - {account: net_sales, direction: up, units: webshop}
+      - {account: cost_of_goods, direction: up, units: webshop}
+      - {account: freight, direction: up, units: webshop}
+    proof: [channel_sales]
+    support: [shipment_record]
+    similar: [carrier_price, competitor_opening]
+    tell_apart: Stores and webshop move in opposite directions; cost per parcel is as planned.
+
+  - id: C13
+    key: overtime
+    label: Overtime or more hours than planned
+    effects:
+      - {account: staff, direction: up, units: any}
+    proof: [roster_hours]
+    support: [ledger_entry]
+    similar: [pay_rise, agency_staff, promotion_change]
+    tell_apart: Hours are above plan; pay per hour is as planned apart from the overtime premium.
+
+  - id: C14
+    key: pay_rise
+    label: General pay rise
+    effects:
+      - {account: staff, direction: up, units: any}
+    proof: [pay_notice]
+    support: [roster_hours]
+    similar: [overtime, agency_staff]
+    tell_apart: Pay per hour rises in all stores from one date; hours are as planned.
+
+  - id: C15
+    key: agency_staff
+    label: Agency staff for absent employees
+    effects:
+      - {account: staff, direction: up, units: any}
+    proof: [absence_record]
+    support: [agency_invoice]
+    similar: [overtime, pay_rise]
+    tell_apart: One store only; absence in the roster and an invoice for the same weeks.
+
+  - id: C16
+    key: campaign_change
+    label: Advertising campaign added, cancelled or moved
+    effects:
+      - {account: marketing, direction: either, units: any}
+    proof: [campaign_plan]
+    support: [ledger_entry]
+    similar: [promotion_change, wrong_month]
+    tell_apart: Advertising spend changes, not the selling prices.
+
+  - id: C17
+    key: rent_indexation
+    label: Rent raised by the index clause
+    effects:
+      - {account: rent, direction: up, units: any}
+    proof: [lease]
+    support: [ledger_entry]
+    similar: [wrong_month]
+    tell_apart: The same higher amount every month from the date in the lease.
+
+  - id: C18
+    key: energy_price
+    label: Energy price change
+    effects:
+      - {account: energy, direction: either, units: any}
+    proof: [energy_contract]
+    support: [ledger_entry]
+    similar: [energy_use]
+    tell_apart: The price per kWh changes; the kWh are as planned.
+
+  - id: C19
+    key: energy_use
+    label: Weather or faulty equipment
+    effects:
+      - {account: energy, direction: either, units: any}
+    proof: [store_note]
+    support: [energy_invoice, ledger_entry]
+    similar: [energy_price]
+    tell_apart: The kWh change; the price per kWh is as planned.
+
+  - id: C20
+    key: wrong_month
+    label: Booked in the wrong month
+    effects:
+      - {account: "*", direction: either, units: any}
+    proof: [supplier_invoice]
+    support: [ledger_entry]
+    similar: [campaign_change, supplier_price, rent_indexation]
+    tell_apart: The service period on the invoice is another month than the booking; the two months offset each other.
+    correction: true
+
+  - id: C21
+    key: wrong_account
+    label: Booked on the wrong account
+    effects:
+      - {account: "*", direction: either, units: any}
+    proof: [supplier_invoice]
+    support: [ledger_entry]
+    similar: [stock_loss, wrong_month]
+    tell_apart: Two accounts of the same store and month differ by the same amount, one up and one down.
+    correction: true
+
+  - id: C22
+    key: budget_error
+    label: Error in the budget
+    effects:
+      - {account: "*", direction: either, units: any}
+    proof: [budget_workpaper]
+    support: [prior_year_ledger]
+    similar: [calendar_shift, product_mix]
+    tell_apart: The actual is in line with last year and the contracts; the budget line is not.
+    correction: true

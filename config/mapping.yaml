@@ -1,0 +1,72 @@
+# How each source system names the same thing. The build step translates every code with this file;
+# a code that is not listed here stops the build.
+
+units:                         # id: ledger cost centre, till, warehouse, roster, name on documents, budget file
+  S01: {ledger: "3101", till: SHR-01, warehouse: W-101, roster: "0001", documents: Harbour Street, budget: "01 Harbour Street"}
+  S02: {ledger: "3102", till: SHR-02, warehouse: W-102, roster: "0002", documents: Station Square, budget: "02 Station Square"}
+  S03: {ledger: "3103", till: SHR-03, warehouse: W-103, roster: "0003", documents: North Gate, budget: "03 North Gate"}
+  S04: {ledger: "3104", till: SHR-04, warehouse: W-104, roster: "0004", documents: River Park, budget: "04 River Park"}
+  S05: {ledger: "3105", till: SHR-05, warehouse: W-105, roster: "0005", documents: Old Market, budget: "05 Old Market"}
+  S06: {ledger: "3106", till: SHR-06, warehouse: W-106, roster: "0006", documents: Castle Road, budget: "06 Castle Road"}
+  S07: {ledger: "3107", till: SHR-07, warehouse: W-107, roster: "0007", documents: Mill Lane, budget: "07 Mill Lane"}
+  S08: {ledger: "3108", till: SHR-08, warehouse: W-108, roster: "0008", documents: Garden Row, budget: "08 Garden Row"}
+  S09: {ledger: "3109", till: SHR-09, warehouse: W-109, roster: "0009", documents: Bridge Street, budget: "09 Bridge Street"}
+  S10: {ledger: "3110", till: SHR-10, warehouse: W-110, roster: "0010", documents: Orchard Way, budget: "10 Orchard Way"}
+  S11: {ledger: "3111", till: SHR-11, warehouse: W-111, roster: "0011", documents: Theatre Square, budget: "11 Theatre Square"}
+  S12: {ledger: "3112", till: SHR-12, warehouse: W-112, roster: "0012", documents: Canal Side, budget: "12 Canal Side"}
+  S13: {ledger: "3113", till: SHR-13, warehouse: W-113, roster: "0013", documents: Church Hill, budget: "13 Church Hill"}
+  S14: {ledger: "3114", till: SHR-14, warehouse: W-114, roster: "0014", documents: Linden Avenue, budget: "14 Linden Avenue"}
+  S15: {ledger: "3115", till: SHR-15, warehouse: W-115, roster: "0015", documents: South Gate, budget: "15 South Gate"}
+  S16: {ledger: "3116", till: SHR-16, warehouse: W-116, roster: "0016", documents: Fountain Place, budget: "16 Fountain Place"}
+  S17: {ledger: "3117", till: SHR-17, warehouse: W-117, roster: "0017", documents: Tower Street, budget: "17 Tower Street"}
+  S18: {ledger: "3118", till: SHR-18, warehouse: W-118, roster: "0018", documents: Meadow Park, budget: "18 Meadow Park"}
+  S19: {ledger: "3119", till: SHR-19, warehouse: W-119, roster: "0019", documents: Willow Corner, budget: "19 Willow Corner"}
+  S20: {ledger: "3120", till: SHR-20, warehouse: W-120, roster: "0020", documents: Post Lane, budget: "20 Post Lane"}
+  S21: {ledger: "3121", till: SHR-21, warehouse: W-121, roster: "0021", documents: Spring Road, budget: "21 Spring Road"}
+  S22: {ledger: "3122", till: SHR-22, warehouse: W-122, roster: "0022", documents: Bell Yard, budget: "22 Bell Yard"}
+  S23: {ledger: "3123", till: SHR-23, warehouse: W-123, roster: "0023", documents: Quarry Street, budget: "23 Quarry Street"}
+  S24: {ledger: "3124", till: SHR-24, warehouse: W-124, roster: "0024", documents: Lake View, budget: "24 Lake View"}
+  WEB: {ledger: "3900", till: SHR-ONLINE, warehouse: W-900, roster: "0900", documents: Webshop, budget: "90 Webshop"}
+  HQ: {ledger: "9000", till: null, warehouse: null, roster: null, documents: Head office, budget: "99 Head office"}
+
+ledger_accounts:               # number in the ledger: our account
+  "3000": {label: Sales, account: net_sales}
+  "3010": {label: Sales returns, account: net_sales}
+  "4000": {label: Goods sold, account: cost_of_goods}
+  "4900": {label: Stock differences, account: shrinkage}
+  "5000": {label: Wages, account: staff}
+  "5010": {label: Overtime, account: staff}
+  "5020": {label: Agency staff, account: staff}
+  "6000": {label: Rent, account: rent}
+  "6100": {label: Electricity, account: energy}
+  "6110": {label: Heating, account: energy}
+  "6200": {label: Advertising, account: marketing}
+  "6300": {label: Outbound parcels, account: freight}
+  "6310": {label: Return parcels, account: freight}
+  "6400": {label: Cleaning, account: other_unit_costs}
+  "6410": {label: Maintenance, account: other_unit_costs}
+  "6420": {label: Waste and levies, account: other_unit_costs}
+  "6430": {label: IT and telephone, account: other_unit_costs}
+  "7000": {label: Head-office salaries, account: head_office}
+  "7010": {label: Head-office IT, account: head_office}
+  "7020": {label: Audit and legal, account: head_office}
+  "7030": {label: Insurance, account: head_office}
+
+budget_lines:                  # line in the budget file: our account
+  Revenue (net): net_sales
+  Cost of sales: cost_of_goods
+  Stock losses: shrinkage
+  Personnel: staff
+  Rent: rent
+  Utilities: energy
+  Advertising: marketing
+  Shipping: freight
+  Other operating costs: other_unit_costs
+  Central costs: head_office
+
+# signs and formats, handled in src/bva/db/build.py
+formats:
+  ledger: {period: YYYY/MM, sign: revenue is negative}
+  budget: {period: Mon YY, sign: all amounts are positive}
+  till: {date: DD.MM.YYYY}
+  others: {date: YYYY-MM-DD}

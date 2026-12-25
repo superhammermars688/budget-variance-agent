@@ -1,0 +1,12 @@
+# The test. Cases come from other companies than the demonstration: same rules, other random numbers.
+# Development cases are used to improve the prompt. Test cases are run once, when the prompt is final.
+seed: 60                       # which cases are drawn from all that qualify
+main_cause_share: 0.20         # a hidden cause counts as a main cause from this share of the amount to explain
+false_claim_share: 0.10        # a wrong cause counts as a false statement from this share on
+
+sets:
+  development: {one_cause: 8, two_causes: 4, conflict: 2, distraction: 2, outside: 2, missing: 2, each_cause_at_least: 0}
+  test: {one_cause: 24, two_causes: 12, conflict: 8, distraction: 4, outside: 6, missing: 6, each_cause_at_least: 2}
+
+repeats: {cases: 20, runs: 3}  # test cases that are run three times, to see whether the answer is stable
+pilot: 5                       # development cases for the first paid run

@@ -1,0 +1,67 @@
+# The fictional company. Nothing here describes a real organisation.
+company:
+  name: Synthetic Home Retail
+  short: SHR
+  sector: home goods
+  currency: EUR
+  target_net_sales: 50000000   # a year; assumption, checked against public statistics with the data
+  fiscal_year: 2026            # calendar year; the causes are hidden in this year
+  reference_year: 2025         # last year, for reference only
+  demo_months: ["2026-10", "2026-11", "2026-12"]
+
+units:
+  large: {label: Large store, count: 6, kind: store}
+  medium: {label: Medium store, count: 12, kind: store}
+  small: {label: Small store, count: 6, kind: store}
+  webshop: {label: Webshop, count: 1, kind: webshop}
+
+# type: revenue or cost. level: unit (belongs to a store or the webshop) or head_office.
+# Store contribution = net sales minus all costs with level "unit".
+accounts:
+  net_sales: {label: Net sales, type: revenue, level: unit}
+  cost_of_goods: {label: Cost of goods, type: cost, level: unit}
+  shrinkage: {label: Shrinkage, type: cost, level: unit}
+  staff: {label: Staff cost, type: cost, level: unit}
+  rent: {label: Rent, type: cost, level: unit}
+  energy: {label: Energy, type: cost, level: unit}
+  marketing: {label: Marketing, type: cost, level: unit}
+  freight: {label: Freight, type: cost, level: unit}
+  other_unit_costs: {label: Other store costs, type: cost, level: unit}
+  head_office: {label: Head-office cost, type: cost, level: head_office}
+
+systems:
+  ledger: General ledger
+  sales: Till and webshop sales
+  warehouse: Warehouse
+  roster: Staff roster
+  documents: Contracts and documents
+  budget: Budget file
+
+# What the agent can cite. Each kind of evidence lives in one system.
+evidence:
+  opening_calendar: {label: Opening hours recorded by the tills, system: sales}
+  roster_hours: {label: Hours worked, system: roster}
+  absence_record: {label: Absence record, system: roster}
+  sales_detail: {label: Sales by product and day, system: sales}
+  channel_sales: {label: Sales by channel, system: sales}
+  prior_year_sales: {label: Sales of last year, system: sales}
+  stock_record: {label: Stock and out-of-stock days, system: warehouse}
+  delivery_record: {label: Goods received with purchase price, system: warehouse}
+  return_record: {label: Returns, system: warehouse}
+  stock_count: {label: Stock count, system: warehouse}
+  shipment_record: {label: Parcels shipped, system: warehouse}
+  store_note: {label: Store note, system: documents}
+  promotion_plan: {label: Promotion plan, system: documents}
+  campaign_plan: {label: Campaign plan, system: documents}
+  supplier_letter: {label: Supplier price letter, system: documents}
+  carrier_notice: {label: Carrier price notice, system: documents}
+  pay_notice: {label: Pay notice, system: documents}
+  agency_invoice: {label: Agency invoice, system: documents}
+  lease: {label: Lease contract, system: documents}
+  energy_contract: {label: Energy contract, system: documents}
+  energy_invoice: {label: Energy invoice with kWh, system: documents}
+  supplier_invoice: {label: Invoice with service period, system: documents}
+  ledger_entry: {label: Ledger entry, system: ledger}
+  prior_year_ledger: {label: Ledger of last year, system: ledger}
+  budget_workpaper: {label: Budget workpaper, system: budget}
+  holiday_calendar: {label: Holiday calendar of the budget, system: budget}

@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bva"
+version = "0.1.0"
+description = "Budget Variance Agent: an AI agent that explains monthly budget variances, with evidence and human approval."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Leo Zhu" }]
+dependencies = [
+    "anthropic>=1.5",
+    "duckdb>=2.0",
+    "pandas>=2.2",
+    "pyarrow>=16",
+    "pydantic>=2.6",
+    "pyyaml>=6.0",
+    "typer>=0.12",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "hypothesis>=6", "ruff>=0.5"]
+
+[project.scripts]
+bva = "bva.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+bva = ["agent/prompt.md"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM"]
+ignore = ["E501", "B008"]  # B008: typer declares CLI options as default arguments
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

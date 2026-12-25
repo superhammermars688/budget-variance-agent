@@ -1,0 +1,5 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "NEXT_PUBLIC_BASE_PATH=/budget-agent npm run build && mv out budget-agent && mkdir out && mv budget-agent out/ && cp out/budget-agent/404.html out/",
+  "redirects": [{ "source": "/((?!budget-agent/|budget-agent$|_next/).*)", "destination": "/budget-agent/$1", "permanent": false }]
+}
