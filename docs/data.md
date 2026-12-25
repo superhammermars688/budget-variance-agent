@@ -59,6 +59,8 @@ The answers are kept in a separate database that only the grading program opens.
 | 7 Totals | Entries = control totals of the ledger; budget lines = total of the budget file |
 | 8 Loading | Rows loaded = rows in the source |
 
+Which tables the database has, and which published designs they agree with, is in [database_design.md](database_design.md).
+
 One cent of difference stops the build and leaves no database. An invoice in the wrong month or on the wrong account does not stop it: the amounts agree, and finding it is the agent's work.
 
 The demonstration has about 1.1 million rows. Both commands together take a few seconds.

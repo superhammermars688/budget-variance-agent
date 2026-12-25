@@ -212,7 +212,7 @@ class Builder:
         self.check("8 loading", "rows loaded and rows in the source", "SELECT table_name, source, rows_loaded, rows_in_source FROM load_log WHERE rows_loaded <> rows_in_source")
 
     def calendar(self) -> None:
-        """The real calendar of the two years, to compare with the holiday dates the budget used."""
+        """The real holidays of the two years, to compare with the dates the budget used, and one row for every day."""
         sp, rows = self.cfg.world.special_days, []
         for year, easter in sp["easter_sunday"].items():
             e = pd.Timestamp(easter)
@@ -220,6 +220,12 @@ class Builder:
             rows += [(n, pd.Timestamp(f"{year}-{d}")) for n, d in zip(("New Year's Day", "Labour Day", "Christmas Day", "Second Day of Christmas"), sp["closed"], strict=True)]
         self.frame("holiday_frame", pd.DataFrame(rows, columns=["holiday", "holiday_date"]), temp=True)
         self.con.execute("CREATE TABLE holiday AS SELECT holiday, holiday_date::DATE AS holiday_date FROM holiday_frame ORDER BY holiday_date")
+        first, last = self.cfg.company.company.reference_year, self.cfg.company.company.fiscal_year
+        self.con.execute(f"""CREATE TABLE calendar AS
+                WITH d AS (SELECT unnest(generate_series(DATE '{first}-01-01', DATE '{last}-12-31', INTERVAL 1 DAY))::DATE AS day)
+                SELECT day, dayname(day) AS weekday, strftime(day, '%Y-%m') AS month, quarter(day)::INT AS quarter, year(day)::INT AS year,
+                       string_agg(holiday, ', ') AS holiday
+                FROM d LEFT JOIN holiday ON holiday_date = day GROUP BY day ORDER BY day""")
 
     def run(self) -> None:
         self.con.execute("CREATE TABLE about AS SELECT ? AS notice, ? AS version", [SYNTHETIC_NOTICE, __version__])

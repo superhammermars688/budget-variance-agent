@@ -161,3 +161,7 @@ The project has its own website in `web/`. It shows the 30 recorded cases, the t
 ## D-038 The project delivers tables, a BI tool only reads them
 
 The project ends with two small tables in `bi/data/`, checked against the report database. A BI tool reads them and never changes a figure. So the look can change without touching the figures, and another BI tool can read the same tables. A company would write the two tables to its data warehouse and let its own BI tool read them. The reports name the versions of prompt and rules from the log, that is, those the explanations were made with.
+
+## D-039 The database is compared with published designs
+
+The analysis database was compared table by table with four public sources: a paper on database design, a retail benchmark, a paper on financial planning and a guidance note of the OECD. 16 of 23 business tables have a counterpart; the other seven are the project's own. The list with the reasons is in [database_design.md](database_design.md).

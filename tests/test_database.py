@@ -1,5 +1,6 @@
 """The build stops at any difference, and the agent's connection can only read."""
 
+import re
 import shutil
 
 import duckdb
@@ -14,6 +15,24 @@ def test_all_checks_passed_and_every_row_arrived(db):
     log = db.analysis("SELECT * FROM check_log")
     assert len(log) >= 45 and log.passed.all()
     assert (db.analysis("SELECT rows_in_source = rows_loaded AS ok FROM load_log").ok).all()
+
+
+def test_the_calendar_has_every_day_once(db):
+    c = db.analysis("SELECT * FROM calendar")
+    assert c.day.is_unique and len(c) == (c.day.max() - c.day.min()).days + 1 == 730
+    for table, day in (("sales_day", "sale_date"), ("return_day", "return_date"), ("hours_day", "work_date"), ("parcel_day", "ship_date"),
+                       ("ledger_entry", "posting_date"), ("holiday", "holiday_date")):
+        assert db.analysis(f"SELECT count(*) AS n FROM {table} WHERE {day} NOT IN (SELECT day FROM calendar)").n[0] == 0, table
+    assert c.holiday.notna().sum() == len(db.analysis("SELECT * FROM holiday"))
+
+
+def test_the_design_document_names_every_table(db):
+    text = (ROOT / "docs" / "database_design.md").read_text(encoding="utf-8")
+    listed = dict(re.findall(r"^\| `(\w+)` \|.*\| (.+) \|$", text, flags=re.M))
+    technical = set(re.findall(r"`(\w+)`", re.search(r"^Technical tables:.*$", text, flags=re.M)[0]))
+    assert set(listed) | technical == set(db.analysis("SELECT table_name FROM information_schema.tables").table_name)
+    with_source = [t for t, origin in listed.items() if not origin.startswith("own: ")]
+    assert f"{len(with_source)} of its {len(listed)} business tables ({len(with_source) / len(listed):.0%})" in text
 
 
 FIRST_SALE = "(SELECT min(rowid) FROM ledger.entries WHERE gl_account = '3000')"
